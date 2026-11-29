@@ -189,6 +189,14 @@ Obsidian: paid SaaS product.
 |---|---|---|---|
 | [Opensidian](https://github.com/jpzk/opensidian) | A privacy-first, open-source, markdown PKM tool with graphs, canvas and community plugins | GPL-3.0 | ★ 303 |
 
+### Readwise Reader
+
+Subscription read-it-later and EPUB reader app with highlights, notes, and full-text search.
+
+| Alternative | Description | License | Stars |
+|---|---|---|---|
+| [EPUB Reader by Palingo](https://github.com/ashenp/palingo-epub-reader) | Local-only MV3 EPUB reader extension for Chrome, Edge, and Firefox with full-text search, highlights, notes, and Markdown export. | MIT |  |
+
 ### Todoist
 
 Todoist: paid SaaS product.

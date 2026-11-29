@@ -3840,5 +3840,19 @@
     "description": "Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends."
    }
   ]
+ },
+ {
+  "slug": "readwise-reader",
+  "name": "Readwise Reader",
+  "category": "Productivity",
+  "description": "Subscription read-it-later and EPUB reader app with highlights, notes, and full-text search.",
+  "alternatives": [
+   {
+    "name": "EPUB Reader by Palingo",
+    "repo": "ashenp/palingo-epub-reader",
+    "license": "MIT",
+    "description": "Local-only MV3 EPUB reader extension for Chrome, Edge, and Firefox with full-text search, highlights, notes, and Markdown export."
+   }
+  ]
  }
 ]
