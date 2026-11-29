@@ -913,6 +913,7 @@ AI chat assistant.
 | [LibreChat](https://github.com/danny-avila/LibreChat) | Multi-provider ChatGPT-style interface. | MIT | ★ 47k |
 | [jan](https://github.com/janhq/jan) | Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. | NOASSERTION | ★ 46k |
 | [JoeBro](https://github.com/joexk1/JoeBro) | Native macOS AI workspace with a local backend: chat, document editing, memory and MCP tools, using Ollama or any API. | GPL-3.0 | ★ 94 |
+| [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) | Desktop AI assistant for macOS, Windows and Linux that runs models on your computer: chat, image generation, file search and MCP tools. | AGPL-3.0 |  |
 
 ### Midjourney
 

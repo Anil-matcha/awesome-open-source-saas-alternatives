@@ -863,6 +863,12 @@
     "repo": "joexk1/JoeBro",
     "license": "GPL-3.0",
     "description": "Native macOS AI workspace with a local backend: chat, document editing, memory and MCP tools, using Ollama or any API."
+   },
+   {
+    "name": "Off Grid AI Desktop",
+    "repo": "off-grid-ai/OGAD",
+    "license": "AGPL-3.0",
+    "description": "Desktop AI assistant for macOS, Windows and Linux that runs models on your computer: chat, image generation, file search and MCP tools."
    }
   ]
  },
