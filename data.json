@@ -1623,6 +1623,12 @@
     "repo": "osbytes/reelsaw",
     "license": "AGPL-3.0",
     "description": "Self-hosted AI clipper: long videos to vertical shorts with face-tracked reframing, verified filler cuts and captions. Runs fully local with Ollama."
+   },
+   {
+    "name": "Clipshaper",
+    "repo": "hollowbit-dev/clipshaper",
+    "license": "GPL-3.0",
+    "description": "Desktop app that turns long videos into vertical clips with captions, on your own computer. No upload, no watermark."
    }
   ]
  },
