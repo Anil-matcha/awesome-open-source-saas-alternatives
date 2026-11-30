@@ -2673,6 +2673,12 @@
     "repo": "osbytes/reelsaw",
     "license": "AGPL-3.0",
     "description": "Self-hosted clipper with word-highlight karaoke captions, hook overlays and filler-word cuts, burned into vertical shorts. Runs fully local."
+   },
+   {
+    "name": "Captionshaper",
+    "repo": "hollowbit-dev/captionshaper",
+    "license": "GPL-3.0",
+    "description": "Desktop app for word-timed subtitles using a local Whisper model. Export SRT or VTT, or burn captions into the video. Works offline."
    }
   ]
  },
