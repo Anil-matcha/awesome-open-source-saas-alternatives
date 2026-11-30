@@ -3373,6 +3373,12 @@
     "repo": "rohanvijaykumar/paperwing",
     "license": "AGPL-3.0",
     "description": "Desktop PDF editor for Windows and macOS: edit text and images, sign, fill forms, OCR, redact, compress, merge and convert. Runs offline, no account."
+   },
+   {
+    "name": "Fileshaper",
+    "repo": "hollowbit-dev/fileshaper",
+    "license": "GPL-3.0",
+    "description": "Offline desktop toolbox to merge, split, organize, compress, fill and sign PDFs. Also converts images, video and audio."
    }
   ]
  },
