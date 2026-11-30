@@ -3586,6 +3586,12 @@
     "repo": "Kernel-Hunter/boost",
     "license": "GPL-3.0",
     "description": "Menu bar app that shows memory use with history, pauses idle apps instead of quitting them, cleans caches that rebuild, and uninstalls apps."
+   },
+   {
+    "name": "Diskshaper",
+    "repo": "hollowbit-dev/diskshaper",
+    "license": "MIT",
+    "description": "Storage cleaner for Mac and Windows that shows what is using space, explains what is safe to remove and moves it to the Trash."
    }
   ]
  },
