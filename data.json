@@ -863,6 +863,12 @@
     "repo": "joexk1/JoeBro",
     "license": "GPL-3.0",
     "description": "Native macOS AI workspace with a local backend: chat, document editing, memory and MCP tools, using Ollama or any API."
+   },
+   {
+    "name": "Quock",
+    "repo": "matteocelani/quock",
+    "license": "MIT",
+    "description": "Open-source iPhone app to chat with Ollama Cloud models, with streaming replies, image and file attachments and web search."
    }
   ]
  },
