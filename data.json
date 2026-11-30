@@ -3840,5 +3840,19 @@
     "description": "Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends."
    }
   ]
+ },
+ {
+  "slug": "oracle-primavera-p6",
+  "name": "Oracle Primavera P6",
+  "category": "Project Management",
+  "description": "Oracle Primavera P6: paid SaaS product.",
+  "alternatives": [
+   {
+    "name": "Vynoriq XER Viewer",
+    "repo": "vynoriq/free-tools",
+    "license": "MIT",
+    "description": "Open Primavera P6 .xer schedules in the browser: Gantt, critical path, float, DCMA-style check and update compare. Export to Excel, nothing uploaded."
+   }
+  ]
  }
 ]
