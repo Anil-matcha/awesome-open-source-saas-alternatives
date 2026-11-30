@@ -3319,6 +3319,12 @@
     "repo": "storytold/lightcraft",
     "license": "Apache-2.0",
     "description": "LightCraft: An open-source non-destructive photo editor written from scratch in Rust"
+   },
+   {
+    "name": "Lightshaper",
+    "repo": "hollowbit-dev/lightshaper",
+    "license": "MIT",
+    "description": "Offline photo editor for RAW and JPEG with sliders, curves, masks, presets and batch export. Originals are never changed."
    }
   ]
  },
