@@ -863,6 +863,12 @@
     "repo": "joexk1/JoeBro",
     "license": "GPL-3.0",
     "description": "Native macOS AI workspace with a local backend: chat, document editing, memory and MCP tools, using Ollama or any API."
+   },
+   {
+    "name": "next-vibe",
+    "repo": "techfreaque/next-vibe",
+    "license": "MIT / GPL-3.0",
+    "description": "Self-hostable multi-model AI chat behind unbottled.ai: 100+ models incl. uncensored ones, per-chat filter level, media generation, OpenAI/Anthropic API."
    }
   ]
  },
