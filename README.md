@@ -615,6 +615,14 @@ Kommo: paid SaaS product.
 |---|---|---|---|
 | [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by | MIT | ★ 5.6k |
 
+### HoneyBook
+
+Client management, proposals, contracts and invoicing for freelancers and small businesses.
+
+| Alternative | Description | License | Stars |
+|---|---|---|---|
+| [Nolvi](https://github.com/nolvihq/nolvi) | Self-hosted CRM, proposals, time tracking and Factur-X invoicing for agencies and freelancers. | AGPL-3.0 |  |
+
 ### HubSpot
 
 CRM with marketing, sales and service hubs.
