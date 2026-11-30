@@ -3840,5 +3840,19 @@
     "description": "Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends."
    }
   ]
+ },
+ {
+  "slug": "gravity",
+  "name": "Gravity",
+  "category": "Developer Tools",
+  "description": "Gravity: paid SaaS product.",
+  "alternatives": [
+   {
+    "name": "Zelo",
+    "repo": "JinPen-G/Zelo",
+    "license": "MIT",
+    "description": "MIT-licensed NestJS/React SaaS foundation with tenant RBAC, subscriptions and a shared admin shell, offered as an adaptable alternative to a paid starter kit."
+   }
+  ]
  }
 ]
