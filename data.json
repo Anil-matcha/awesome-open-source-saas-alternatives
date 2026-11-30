@@ -3373,6 +3373,12 @@
     "repo": "rohanvijaykumar/paperwing",
     "license": "AGPL-3.0",
     "description": "Desktop PDF editor for Windows and macOS: edit text and images, sign, fill forms, OCR, redact, compress, merge and convert. Runs offline, no account."
+   },
+   {
+    "name": "Vynoriq PDF Tools",
+    "repo": "vynoriq/free-tools",
+    "license": "MIT",
+    "description": "25 PDF tools that run in the browser: merge, split, compress, sign, crop, repair, watermark and convert. No upload, no account, no watermark."
    }
   ]
  },
