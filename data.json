@@ -3840,5 +3840,19 @@
     "description": "Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends."
    }
   ]
+ },
+ {
+  "slug": "bluebeam-revu",
+  "name": "Bluebeam Revu",
+  "category": "Productivity",
+  "description": "Bluebeam Revu: paid SaaS product.",
+  "alternatives": [
+   {
+    "name": "Vynoriq PlanMark",
+    "repo": "vynoriq/free-tools",
+    "license": "MIT",
+    "description": "Construction drawing markup in the browser: revision clouds, stamps, length/area/count take-off at scale and revision compare. Files never uploaded."
+   }
+  ]
  }
 ]
