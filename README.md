@@ -1684,6 +1684,7 @@ QuickBooks: paid SaaS product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [bigcapital](https://github.com/bigcapitalhq/bigcapital) | 💵 Independent financial accounting with intelligent reporting, alternative to Quickbooks, Xero, Wave. | AGPL-3.0 | ★ 4.3k |
+| [bank-gl-reconciler-cli](https://github.com/hanzili/bank-gl-reconciler-cli) | Zero-dependency offline CLI for 3-pass Bank-to-GL cash reconciliation, Stripe/Shopify batch payouts, $0.00 GAAP proof, and QBO/Xero/NetSuite adjusting JEs. | MIT |  |
 
 ### Xero
 

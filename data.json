@@ -1745,6 +1745,12 @@
     "repo": "bigcapitalhq/bigcapital",
     "license": "AGPL-3.0",
     "description": "💵 Independent financial accounting with intelligent reporting, alternative to Quickbooks, Xero, Wave."
+   },
+   {
+    "name": "bank-gl-reconciler-cli",
+    "repo": "hanzili/bank-gl-reconciler-cli",
+    "license": "MIT",
+    "description": "Zero-dependency offline CLI for 3-pass Bank-to-GL cash reconciliation, Stripe/Shopify batch payouts, $0.00 GAAP proof, and QBO/Xero/NetSuite adjusting JEs."
    }
   ]
  },
