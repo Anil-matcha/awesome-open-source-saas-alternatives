@@ -1269,6 +1269,12 @@
     "repo": "AltoRank/altorank",
     "license": "AGPL-3.0",
     "description": "Open-source SEO content software: researches what your buyers search for and drafts sourced articles. Self-host it free."
+   },
+   {
+    "name": "Google Trends for Agent",
+    "repo": "meka-im/google-trends-for-agent",
+    "license": "MIT",
+    "description": "Open-source pytrends alternative (CLI & MCP) with calibrated daily search volume via 59 Google Ads anchors."
    }
   ]
  },
