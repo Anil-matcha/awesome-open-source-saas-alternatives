@@ -2121,6 +2121,12 @@
     "repo": "shivam-taneja/yeet",
     "license": "MIT",
     "description": "Free browser extension that auto cross-posts between X and Threads in both directions, with images. Runs locally, no API keys."
+   },
+   {
+    "name": "Hermoso",
+    "repo": "hermoso-ai/hermoso",
+    "license": "Apache-2.0",
+    "description": "Open-source AI marketing platform: schedule posts to social channels, plus AI ads, email and campaigns on 16 ad platforms. Self-host with Docker."
    }
   ]
  },
