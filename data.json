@@ -1569,6 +1569,12 @@
     "repo": "conrader/plainsay",
     "license": "MIT",
     "description": "Native Mac menu-bar dictation: hold a key, speak, and text lands at your cursor. Free Local mode runs Whisper or Parakeet on device, no account."
+   },
+   {
+    "name": "Sayglyph",
+    "repo": "DamienDrash/sayglyph",
+    "license": "Apache-2.0",
+    "description": "Push-to-talk dictation for macOS, Windows and Linux: Whisper and a local LLM clean up your words on your computer, with no cloud and no account."
    }
   ]
  },
