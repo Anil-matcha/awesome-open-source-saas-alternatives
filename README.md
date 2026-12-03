@@ -1901,6 +1901,22 @@ Folge: paid SaaS product.
 |---|---|---|---|
 | [StepForge](https://github.com/Twest2/StepForge) | Turn your clicks into step-by-step guides. A free, local-first desktop app for Windows and Linux: record a task, edit the steps, then export to PDF, Word, Power | Apache-2.0 | ★ 18 |
 
+### GitBook
+
+Hosted platform for product and technical docs.
+
+| Alternative | Description | License | Stars |
+|---|---|---|---|
+| [Doxa](https://github.com/Doxahq/doxa) | Open-source AI docs platform that writes docs from your GitHub repo and updates them when you merge. | Apache-2.0 |  |
+
+### Mintlify
+
+Hosted documentation platform for developer docs.
+
+| Alternative | Description | License | Stars |
+|---|---|---|---|
+| [Doxa](https://github.com/Doxahq/doxa) | Open-source AI docs platform that writes docs from your GitHub repo and updates them when you merge. | Apache-2.0 |  |
+
 ### Scribe
 
 Scribe: paid SaaS product.
