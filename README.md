@@ -51,6 +51,7 @@ All-in-one workspace for notes, docs and wikis.
 | [Koru](https://github.com/koruworks/mono) | Local-first, open-source workspace for notes, docs and files, built in Rust. Imports from Notion, Evernote, OneNote and Google Docs. | MPL-2.0 | ★ 59 |
 | [BookmarkForge](https://github.com/bookmarkforge/bookmarkforge-core) | Local-first AI knowledge vault with encrypted bookmarks and notes, offline access, smart search and a knowledge graph. | MIT |  |
 | [Leafdesk](https://github.com/esmworks/leafdesk) | Self-hosted workspace of pages and databases with realtime collaboration and a built-in MCP server for AI assistants. | AGPL-3.0 | ★ 6 |
+| [Knovum](https://github.com/madebyzan/knovum) | Local-first AI knowledge workspace for notes, PDFs and recordings, with answers cited to the exact page or timestamp. | MIT |  |
 
 ### Airtable
 
@@ -89,6 +90,7 @@ Note taking.
 |---|---|---|---|
 | [Joplin](https://github.com/laurent22/joplin) | Note-taking app with end-to-end encrypted sync. | AGPL-3.0 | ★ 57k |
 | [notesnook](https://github.com/streetwriters/notesnook) | A fully open source & end-to-end encrypted note taking alternative to Evernote. | GPL-3.0 | ★ 15k |
+| [Knovum](https://github.com/madebyzan/knovum) | Local-first AI knowledge workspace that connects notes, PDFs and recordings into one board. | MIT |  |
 
 ### DocuSign
 
@@ -188,6 +190,7 @@ Obsidian: paid SaaS product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [Opensidian](https://github.com/jpzk/opensidian) | A privacy-first, open-source, markdown PKM tool with graphs, canvas and community plugins | GPL-3.0 | ★ 427 |
+| [Knovum](https://github.com/madebyzan/knovum) | Local-first knowledge workspace with a visual board, cited answers and AI creation built in. | MIT |  |
 
 ### Todoist
 
@@ -1059,6 +1062,7 @@ NotebookLM: paid SaaS product.
 |---|---|---|---|
 | [notebookllama](https://github.com/run-llama/notebookllama) | A fully open-source, LlamaCloud-backed alternative to NotebookLM | MIT | ★ 2.0k |
 | [insights-lm-public](https://github.com/theaiautomators/insights-lm-public) | Open-source, self-hosted alternative to NotebookLM. Chat with your documents, generate audio summaries, and ground AI in your own sources—built with Supabase an | MIT | ★ 662 |
+| [Knovum](https://github.com/madebyzan/knovum) | Open-source NotebookLM alternative — research your own sources, get cited answers, and turn them into documents, images and voiceovers. | MIT |  |
 
 ### Murf AI
 

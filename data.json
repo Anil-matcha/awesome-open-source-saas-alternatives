@@ -70,6 +70,12 @@
     "repo": "esmworks/leafdesk",
     "license": "AGPL-3.0",
     "description": "Self-hosted workspace of pages and databases with realtime collaboration and a built-in MCP server for AI assistants."
+   },
+   {
+    "name": "Knovum",
+    "repo": "madebyzan/knovum",
+    "license": "MIT",
+    "description": "Local-first AI knowledge workspace for notes, PDFs and recordings, with answers cited to the exact page or timestamp."
    }
   ]
  },
@@ -819,6 +825,12 @@
     "repo": "streetwriters/notesnook",
     "license": "GPL-3.0",
     "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote."
+   },
+   {
+    "name": "Knovum",
+    "repo": "madebyzan/knovum",
+    "license": "MIT",
+    "description": "Local-first AI knowledge workspace that connects notes, PDFs and recordings into one board."
    }
   ]
  },
@@ -2217,6 +2229,12 @@
     "repo": "theaiautomators/insights-lm-public",
     "license": "MIT",
     "description": "Open-source, self-hosted alternative to NotebookLM. Chat with your documents, generate audio summaries, and ground AI in your own sources—built with Supabase an"
+   },
+   {
+    "name": "Knovum",
+    "repo": "madebyzan/knovum",
+    "license": "MIT",
+    "description": "Open-source NotebookLM alternative — research your own sources, get cited answers, and turn them into documents, images and voiceovers."
    }
   ]
  },
@@ -3810,6 +3828,12 @@
     "repo": "jpzk/opensidian",
     "license": "GPL-3.0",
     "description": "A privacy-first, open-source, markdown PKM tool with graphs, canvas and community plugins"
+   },
+   {
+    "name": "Knovum",
+    "repo": "madebyzan/knovum",
+    "license": "MIT",
+    "description": "Local-first knowledge workspace with a visual board, cited answers and AI creation built in."
    }
   ]
  },
