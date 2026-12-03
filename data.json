@@ -2867,6 +2867,12 @@
     "repo": "SamurAIGPT/my-podcast",
     "license": "See repo",
     "description": "Open-source AI voiceover & podcast narration studio"
+   },
+   {
+    "name": "AudioSmith",
+    "repo": "hehehai/AudioSmith",
+    "license": "AGPL-3.0",
+    "description": "Local-first macOS app for text-to-speech, voice design, voice cloning, multi-speaker audiobooks, dubbing, and transcription on Apple Silicon (https://actnow.dev/audiosmith)."
    }
   ]
  },
