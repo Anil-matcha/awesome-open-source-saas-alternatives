@@ -3840,5 +3840,19 @@
     "description": "Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends."
    }
   ]
+ },
+ {
+  "slug": "autocad",
+  "name": "AutoCAD",
+  "category": "Design",
+  "description": "AutoCAD: paid SaaS product.",
+  "alternatives": [
+   {
+    "name": "TrueDraft CAD",
+    "repo": "truedraftcad/truedraft-cad",
+    "license": "AGPL-3.0",
+    "description": "Browser-native 2D/3D architectural floor plan CAD with sketch tracing, AutoCAD DXF import/export, scaled PDF blueprints, and watertight 3D-print STL export."
+   }
+  ]
  }
 ]
