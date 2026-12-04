@@ -70,6 +70,12 @@
     "repo": "esmworks/leafdesk",
     "license": "AGPL-3.0",
     "description": "Self-hosted workspace of pages and databases with realtime collaboration and a built-in MCP server for AI assistants."
+   },
+   {
+    "name": "Knovum",
+    "repo": "madebyzan/knovum",
+    "license": "MIT",
+    "description": "Local-first AI workspace replacing Notion pages and Notion AI with on-device notes, transcription and cited answers. MIT, macOS and Windows, no account."
    }
   ]
  },
