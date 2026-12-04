@@ -955,6 +955,12 @@
     "repo": "excalidraw/excalidraw",
     "license": "MIT",
     "description": "Virtual hand-drawn style whiteboard."
+   },
+   {
+    "name": "Slatebox",
+    "repo": "Slatebox/slatebox",
+    "license": "MIT",
+    "description": "Open-source team canvas for mind maps, flowcharts, diagrams and boards, edited live; agents join over MCP. Self-host in one container."
    }
   ]
  },
