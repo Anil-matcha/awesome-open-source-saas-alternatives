@@ -1583,6 +1583,12 @@
     "repo": "dograh-hq/dograh",
     "license": "BSD-2-Clause",
     "description": "Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across Speech to Speech or LLM/STT/TTS, with a visual workflow builder,"
+   },
+   {
+    "name": "Linedesk",
+    "repo": "linedesk/linedesk",
+    "license": "MIT",
+    "description": "Open-source, self-hostable AI phone receptionist that answers calls, books appointments, and includes an MCP server."
    }
   ]
  },
@@ -1597,6 +1603,12 @@
     "repo": "dograh-hq/dograh",
     "license": "BSD-2-Clause",
     "description": "Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across Speech to Speech or LLM/STT/TTS, with a visual workflow builder,"
+   },
+   {
+    "name": "Linedesk",
+    "repo": "linedesk/linedesk",
+    "license": "MIT",
+    "description": "Open-source, self-hostable AI phone receptionist that answers calls, books appointments, and includes an MCP server."
    }
   ]
  },

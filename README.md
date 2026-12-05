@@ -1101,6 +1101,7 @@ Vapi: paid SaaS product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [dograh](https://github.com/dograh-hq/dograh) | Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across Speech to Speech or LLM/STT/TTS, with a visual workflow builder, | BSD-2-Clause | ★ 6.3k |
+| [Linedesk](https://github.com/linedesk/linedesk) | Open-source, self-hostable AI phone receptionist that answers calls, books appointments, and includes an MCP server. | MIT |  |
 
 ### Facetune
 
@@ -1117,6 +1118,7 @@ Retell AI: paid SaaS product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [dograh](https://github.com/dograh-hq/dograh) | Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across Speech to Speech or LLM/STT/TTS, with a visual workflow builder, | BSD-2-Clause | ★ 6.3k |
+| [Linedesk](https://github.com/linedesk/linedesk) | Open-source, self-hostable AI phone receptionist that answers calls, books appointments, and includes an MCP server. | MIT |  |
 
 ### Replika
 
