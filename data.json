@@ -3840,5 +3840,19 @@
     "description": "Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends."
    }
   ]
+ },
+ {
+  "slug": "vidiq",
+  "name": "vidIQ",
+  "category": "Analytics",
+  "description": "vidIQ: paid SaaS product.",
+  "alternatives": [
+   {
+    "name": "Youtube Advanced Suite",
+    "repo": "nicklaunches/youtube-advanced-suite",
+    "license": "MIT",
+    "description": "Open-source analytics for your own YouTube channel: local SQLite history, dashboard and an MCP server for AI agents. Own channel only; unofficial."
+   }
+  ]
  }
 ]
