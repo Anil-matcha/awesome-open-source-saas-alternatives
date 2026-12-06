@@ -894,7 +894,7 @@
     "name": "Mercury CLI",
     "repo": "Whq02/MercuryCLI",
     "license": "Apache-2.0",
-    "description": "Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated git worktrees, on 22 model providers or local models."
+    "description": "Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated git worktrees, on 80+ model providers or local models."
    }
   ]
  },
