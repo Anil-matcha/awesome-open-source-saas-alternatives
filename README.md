@@ -1598,6 +1598,7 @@ Aggregates the status pages of the cloud services and SaaS vendors you depend on
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [Some Systems Operational](https://github.com/thumsl/somesystemsoperational) | One status page for 250+ internet services, read from their official status pages, with 90-day history and a JSON API. Self-hosted, no dependencies. | MIT | ★ 1 |
+| [AI Cloud Status Monitor MCP](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp) | Open-source zero-key MCP server aggregating live status pages and incident feeds across AI and cloud infrastructure providers ([hosted docs](https://mcpstamp.com/free-servers/ai-cloud-status-monitor-mcp/)). | MIT | 1 |
 
 ## Customer Support
 
