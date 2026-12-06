@@ -3840,5 +3840,19 @@
     "description": "Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends."
    }
   ]
+ },
+ {
+  "slug": "mem0",
+  "name": "Mem0",
+  "category": "AI",
+  "description": "Mem0: paid SaaS AI memory layer for agents.",
+  "alternatives": [
+   {
+    "name": "ColdMemory",
+    "repo": "ColdStack-dev/coldstack",
+    "license": "Apache-2.0",
+    "description": "Local-first AI agent memory in pure Python stdlib with live file:line citations, instant rm forget, session indexing, and MCP support."
+   }
+  ]
  }
 ]

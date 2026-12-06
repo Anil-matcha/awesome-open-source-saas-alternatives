@@ -1232,6 +1232,14 @@ E2B: paid SaaS product.
 |---|---|---|---|
 | [virtx](https://github.com/brekkylab/virtx) | Disposable Linux microVM sandboxes for AI agents and untrusted code, self-hosted on your machine or server and driven from Python, Node or Rust. | Apache-2.0 | ★ 21 |
 
+### Mem0
+
+Mem0: paid SaaS AI memory layer for agents.
+
+| Alternative | Description | License | Stars |
+|---|---|---|---|
+| [ColdMemory](https://github.com/ColdStack-dev/coldstack) | Local-first AI agent memory in pure Python stdlib with live file:line citations, instant rm forget, session indexing, and MCP support. | Apache-2.0 |  |
+
 ### PromptPerfect
 
 PromptPerfect: paid SaaS product.
