@@ -1591,6 +1591,14 @@ Pingdom: paid SaaS product.
 | [temps](https://github.com/gotempsh/temps) | AI-native open-source alternative to Vercel + Sentry + PostHog + Pingdom + Resend + E2B. 440+ CLI operations with drop-in skills for Claude Code, Codex & OpenCo | Apache-2.0 | ★ 953 |
 | [SolidPing](https://github.com/fclairamb/solidping) | Self-hostable uptime monitoring: 40+ check types, multi-region workers, private agents, status pages, incidents and on-call escalation. | AGPL-3.0 | ★ 71 |
 
+### Atlassian Statuspage
+
+Hosted incident communication and service status pages.
+
+| Alternative | Description | License | Stars |
+|---|---|---|---|
+| [Fork-AnyIndustry](https://github.com/pjrpjr/fork-any-industry) | Clean-room OpenAPI/GraphQL compiler generating zero-dep SQLite WAL status-page, webhook & license-server drop-ins + migrators. | MIT |  |
+
 ### StatusGator
 
 Aggregates the status pages of the cloud services and SaaS vendors you depend on.
