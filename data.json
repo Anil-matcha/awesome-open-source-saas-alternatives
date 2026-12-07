@@ -2217,6 +2217,12 @@
     "repo": "theaiautomators/insights-lm-public",
     "license": "MIT",
     "description": "Open-source, self-hosted alternative to NotebookLM. Chat with your documents, generate audio summaries, and ground AI in your own sources—built with Supabase an"
+   },
+   {
+    "name": "Knovum",
+    "repo": "madebyzan/knovum",
+    "license": "MIT",
+    "description": "Open source desktop knowledge base that answers from your own notes, PDFs and recordings, with citations to the page or timestamp behind each answer."
    }
   ]
  },
