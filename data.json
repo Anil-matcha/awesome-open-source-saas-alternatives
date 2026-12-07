@@ -3772,6 +3772,20 @@
   ]
  },
  {
+  "slug": "honeybook",
+  "name": "HoneyBook",
+  "category": "CRM",
+  "description": "Client management, proposals, contracts and invoicing for freelancers and small businesses.",
+  "alternatives": [
+   {
+    "name": "Nolvi",
+    "repo": "nolvihq/nolvi",
+    "license": "AGPL-3.0",
+    "description": "Self-hosted CRM, proposals, time tracking and Factur-X invoicing for agencies and freelancers."
+   }
+  ]
+ },
+ {
   "slug": "sensor-tower",
   "name": "Sensor Tower",
   "category": "Marketing",
