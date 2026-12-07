@@ -2579,6 +2579,12 @@
     "repo": "yylo-dev/yylo",
     "license": "MIT",
     "description": "Self-hosted orchestration layer for AI coding agents: Kanban, task state, and merge orchestration for Claude Code, Codex, and other CLI agents."
+   },
+   {
+    "name": "Olivares AI",
+    "repo": "olivaresai/olivares",
+    "license": "AGPL-3.0",
+    "description": "Self-hosted Linux AI server for builders, teams, or orgs: run Claude Code, Antigravity, Codex, ACP agents, and local models in OS-confined browser sessions."
    }
   ]
  },
