@@ -995,6 +995,12 @@
     "repo": "alexandrehtrb/Pororoca",
     "license": "NOASSERTION",
     "description": "An API testing tool with support for HTTP/2 and HTTP/3. Alternative to Postman."
+   },
+   {
+    "name": "Probe",
+    "repo": "crizant/probe",
+    "license": "Apache-2.0",
+    "description": "Fast native local-first API client for macOS, Windows and Linux, with a CLI for CI. Collections are plain YAML files you keep in Git."
    }
   ]
  },
