@@ -3506,6 +3506,20 @@
   ]
  },
  {
+  "slug": "statuspage",
+  "name": "Atlassian Statuspage",
+  "category": "Monitoring",
+  "description": "Hosted incident communication and service status pages.",
+  "alternatives": [
+   {
+    "name": "Fork-AnyIndustry",
+    "repo": "pjrpjr/fork-any-industry",
+    "license": "MIT",
+    "description": "Clean-room OpenAPI/GraphQL compiler generating zero-dep SQLite WAL status-page, webhook & license-server drop-ins + migrators."
+   }
+  ]
+ },
+ {
   "slug": "revenuecat",
   "name": "RevenueCat",
   "category": "Developer Tools",
