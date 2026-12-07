@@ -3840,5 +3840,33 @@
     "description": "Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends."
    }
   ]
+ },
+ {
+  "slug": "mintlify",
+  "name": "Mintlify",
+  "category": "Documentation",
+  "description": "Hosted documentation platform for developer docs.",
+  "alternatives": [
+   {
+    "name": "Doxa",
+    "repo": "Doxahq/doxa",
+    "license": "Apache-2.0",
+    "description": "Open-source AI docs platform that writes docs from your GitHub repo and updates them when you merge."
+   }
+  ]
+ },
+ {
+  "slug": "gitbook",
+  "name": "GitBook",
+  "category": "Documentation",
+  "description": "Hosted platform for product and technical docs.",
+  "alternatives": [
+   {
+    "name": "Doxa",
+    "repo": "Doxahq/doxa",
+    "license": "Apache-2.0",
+    "description": "Open-source AI docs platform that writes docs from your GitHub repo and updates them when you merge."
+   }
+  ]
  }
 ]
