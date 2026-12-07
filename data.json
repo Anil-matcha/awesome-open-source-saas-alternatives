@@ -3684,6 +3684,12 @@
     "repo": "OrchestratorInc/agent-orchestrator",
     "license": "Apache-2.0",
     "description": "Open-source desktop app that runs Claude Code, Codex and other coding agents in parallel git worktrees and follows each PR through CI and review."
+   },
+   {
+    "name": "Aixle Flow",
+    "repo": "AixleHQ/flow",
+    "license": "Apache-2.0",
+    "description": "Self-hosted Kanban board that runs Claude Code, Codex and other coding agents in containers through durable workflows, from ticket to pull request."
    }
   ]
  },
