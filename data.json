@@ -3840,5 +3840,19 @@
     "description": "Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends."
    }
   ]
+ },
+ {
+  "slug": "podwise",
+  "name": "Podwise",
+  "category": "AI",
+  "description": "Podwise: paid SaaS product.",
+  "alternatives": [
+   {
+    "name": "PodLocal",
+    "repo": "JinghaoZhao/podlocal",
+    "license": "MIT",
+    "description": "Open-source local-first Podwise alternative on Apple Silicon: 75x RT diarized ASR, interactive bilingual Web Reader, and Obsidian/Notion/SRT export."
+   }
+  ]
  }
 ]
