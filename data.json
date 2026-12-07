@@ -819,6 +819,12 @@
     "repo": "streetwriters/notesnook",
     "license": "GPL-3.0",
     "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote."
+   },
+   {
+    "name": "Knovum",
+    "repo": "madebyzan/knovum",
+    "license": "MIT",
+    "description": "Open source desktop notes and research library where capture, transcription and OCR run on your machine and answers cite the page or timestamp."
    }
   ]
  },
