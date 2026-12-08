@@ -1687,6 +1687,20 @@
   ]
  },
  {
+  "slug": "gohighlevel",
+  "name": "GoHighLevel",
+  "category": "CRM",
+  "description": "All-in-one CRM and marketing platform for agencies.",
+  "alternatives": [
+   {
+    "name": "madOS",
+    "repo": "hachly/mados",
+    "license": "AGPL-3.0",
+    "description": "White-label CRM, inbox, workflows, bookings and sites for agencies, with a sub-account per client. Hosted madOS Cloud or self-host with Docker."
+   }
+  ]
+ },
+ {
   "slug": "shodan",
   "name": "Shodan",
   "category": "Security",
