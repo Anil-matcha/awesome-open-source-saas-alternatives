@@ -1903,6 +1903,12 @@
     "repo": "Natively-AI-assistant/natively-cluely-ai-assistant",
     "license": "NOASSERTION",
     "description": "Natively — Free open-source AI meeting assistant, interview copilot, and note taker. The best alternative to Cluely, Otter, Granola, Final Round AI, Fireflies, "
+   },
+   {
+    "name": "Stenografista",
+    "repo": "pantafive/stenografista",
+    "license": "MIT",
+    "description": "macOS call recorder that transcribes, tells speakers apart and summarizes on the device with local models. No bot joins the call and audio stays on the Mac."
    }
   ]
  },
