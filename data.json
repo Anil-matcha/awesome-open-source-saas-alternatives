@@ -3333,6 +3333,12 @@
     "repo": "storytold/effectcraft",
     "license": "Apache-2.0",
     "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in Rust"
+   },
+   {
+    "name": "HyperFrames",
+    "repo": "heygen-com/hyperframes",
+    "license": "Apache-2.0",
+    "description": "HTML-based motion graphics and video: titles, charts and animations written in HTML, CSS and GSAP, rendered to MP4 by a CLI, by hand or by an AI coding agent."
    }
   ]
  },
