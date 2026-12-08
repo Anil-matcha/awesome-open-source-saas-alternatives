@@ -1300,6 +1300,14 @@ Okta: paid SaaS product.
 |---|---|---|---|
 | [Casdoor](https://github.com/casdoor/casdoor) | Open-source IAM and SSO server for employees and customers: OIDC, SAML, LDAP, RADIUS, SCIM and MFA, self-hosted with no per-user fees. | Apache-2.0 | ★ 15k |
 
+### Snyk
+
+Developer security platform for code, dependencies, IaC, and containers.
+
+| Alternative | Description | License | Stars |
+|---|---|---|---|
+| [ShipVet](https://github.com/bradley0710/shipvet) | Zero-dependency local security scanner for secrets, IaC, CVE/OSV, SARIF, CycloneDX SBOM, and AI coding agent configs (CLI + MCP server). | MIT |  |
+
 ## Developer Tools
 
 ### Firebase
