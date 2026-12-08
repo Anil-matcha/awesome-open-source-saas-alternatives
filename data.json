@@ -1903,6 +1903,12 @@
     "repo": "Natively-AI-assistant/natively-cluely-ai-assistant",
     "license": "NOASSERTION",
     "description": "Natively — Free open-source AI meeting assistant, interview copilot, and note taker. The best alternative to Cluely, Otter, Granola, Final Round AI, Fireflies, "
+   },
+   {
+    "name": "FreeCrow",
+    "repo": "freecrow-project/freecrow-tools",
+    "license": "AGPL-3.0",
+    "description": "Free in-browser transcription and subtitles with Whisper (WebAssembly), plus audio/video tools on FFmpeg.wasm. Files never leave the device; no sign-up."
    }
   ]
  },
