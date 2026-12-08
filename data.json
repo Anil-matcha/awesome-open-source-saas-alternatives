@@ -2673,6 +2673,12 @@
     "repo": "osbytes/reelsaw",
     "license": "AGPL-3.0",
     "description": "Self-hosted clipper with word-highlight karaoke captions, hook overlays and filler-word cuts, burned into vertical shorts. Runs fully local."
+   },
+   {
+    "name": "FreeCrow",
+    "repo": "freecrow-project/freecrow-tools",
+    "license": "AGPL-3.0",
+    "description": "Free in-browser auto subtitles with Whisper (WebAssembly), plus audio/video tools on FFmpeg.wasm. Files never leave the device; no sign-up"
    }
   ]
  },
