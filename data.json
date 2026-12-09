@@ -2844,7 +2844,7 @@
     "name": "tivrin-mcp-server",
     "repo": "Tivrin/tivrin-mcp-server",
     "license": "MIT",
-    "description": "Zero-auth MCP server and CLI tools for searching 465,000+ open jobs, visa sponsorship roles, salary ranges, and tech stacks across 21 markets."
+    "description": "Zero-auth MCP server and CLI tools for searching 500,000+ open jobs, visa sponsorship roles, salary ranges, and tech stacks across 28 global markets."
    }
   ]
  },
@@ -3757,7 +3757,7 @@
     "name": "tivrin-mcp-server",
     "repo": "Tivrin/tivrin-mcp-server",
     "license": "MIT",
-    "description": "Zero-auth MCP server for live job discovery across 465,000+ openings, role salary benchmarks, employer directories, and visa sponsorship intelligence."
+    "description": "Zero-auth MCP server for live job discovery across 500,000+ openings, role salary benchmarks, employer directories, and visa sponsorship across 28 markets."
    }
   ]
  },
