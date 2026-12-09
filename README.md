@@ -622,6 +622,7 @@ CRM with marketing, sales and service hubs.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [Relaticle](https://github.com/relaticle/relaticle) | Open-source CRM with a built-in AI assistant and an MCP server for Claude and ChatGPT. | AGPL-3.0 | ★ 2.0k |
+| [supacrm](https://github.com/alexandre-sarfati/supacrm) | Open-source CRM your AI assistant reads and writes over MCP: one row per person, what was said with them and your reminders. | AGPL-3.0 |  |
 
 ## Project Management
 
