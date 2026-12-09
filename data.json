@@ -895,6 +895,12 @@
     "repo": "Whq02/MercuryCLI",
     "license": "Apache-2.0",
     "description": "Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated git worktrees, on 22 model providers or local models."
+   },
+   {
+    "name": "ProPR",
+    "repo": "integry/propr",
+    "license": "Apache-2.0",
+    "description": "Self-host the issue-to-PR part of Copilot: run coding agents in parallel with separate Docker containers and Git worktrees."
    }
   ]
  },
