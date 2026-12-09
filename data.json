@@ -1491,6 +1491,12 @@
     "repo": "fonoster/fonoster",
     "license": "MIT",
     "description": "🚀 The open-source alternative to Twilio."
+   },
+   {
+    "name": "textbee",
+    "repo": "textbee/textbee",
+    "license": "AGPL-3.0",
+    "description": "SMS gateway that turns your own Android phone into an SMS API: send and receive SMS from your own number with a REST API and webhooks. Self-hostable."
    }
   ]
  },
