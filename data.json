@@ -3768,6 +3768,12 @@
     "repo": "relaticle/relaticle",
     "license": "AGPL-3.0",
     "description": "Open-source CRM with a built-in AI assistant and an MCP server for Claude and ChatGPT."
+   },
+   {
+    "name": "supacrm",
+    "repo": "alexandre-sarfati/supacrm",
+    "license": "AGPL-3.0",
+    "description": "Open-source CRM your AI assistant reads and writes over MCP: one row per person, what was said with them and your reminders."
    }
   ]
  },
