@@ -2839,6 +2839,12 @@
     "repo": "career-ops-hq/career-ops",
     "license": "MIT",
     "description": "Open-source AI job search agent: scores each job against your CV, tailors an ATS-friendly resume and tracks applications from your terminal."
+   },
+   {
+    "name": "tivrin-mcp-server",
+    "repo": "Tivrin/tivrin-mcp-server",
+    "license": "MIT",
+    "description": "Zero-auth MCP server and CLI tools for searching 500,000+ open jobs, visa sponsorship roles, salary ranges, and tech stacks across 28 global markets."
    }
   ]
  },
@@ -2853,6 +2859,12 @@
     "repo": "SamurAIGPT/ai-resume-builder",
     "license": "See repo",
     "description": "Open-source AI resume builder & optimizer"
+   },
+   {
+    "name": "ats-resume-and-negotiation-templates",
+    "repo": "Tivrin/ats-resume-and-negotiation-templates",
+    "license": "MIT",
+    "description": "Open-source ATS-friendly resume templates, cold recruiter outreach scripts, interview prep checklists, and offer negotiation guides in Markdown."
    }
   ]
  },
@@ -3740,6 +3752,12 @@
     "repo": "career-ops-hq/career-ops",
     "license": "MIT",
     "description": "Open-source AI job search agent with a local job application tracker: scores each job against your CV and tailors your resume, from your terminal."
+   },
+   {
+    "name": "tivrin-mcp-server",
+    "repo": "Tivrin/tivrin-mcp-server",
+    "license": "MIT",
+    "description": "Zero-auth MCP server for live job discovery across 500,000+ openings, role salary benchmarks, employer directories, and visa sponsorship across 28 markets."
    }
   ]
  },

@@ -114,6 +114,7 @@ Teal: paid SaaS product.
 |---|---|---|---|
 | [ai-resume-builder](https://github.com/SamurAIGPT/ai-resume-builder) | Open-source AI resume builder & optimizer | See repo | ★ 14 |
 | [career-ops](https://github.com/career-ops-hq/career-ops) | Open-source AI job search agent: scores each job against your CV, tailors an ATS-friendly resume and tracks applications from your terminal. | MIT | ★ 87k |
+| [tivrin-mcp-server](https://github.com/Tivrin/tivrin-mcp-server) | Zero-auth MCP server and CLI tools for searching 500,000+ open jobs, visa sponsorship roles, salary ranges, and tech stacks across 28 global markets. | MIT |  |
 
 ### Kickresume
 
@@ -122,6 +123,7 @@ Kickresume: paid SaaS product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [ai-resume-builder](https://github.com/SamurAIGPT/ai-resume-builder) | Open-source AI resume builder & optimizer | See repo | ★ 14 |
+| [ats-resume-and-negotiation-templates](https://github.com/Tivrin/ats-resume-and-negotiation-templates) | Open-source ATS-friendly resume templates, cold recruiter outreach scripts, interview prep checklists, and offer negotiation guides in Markdown. | MIT |  |
 
 ### Adobe Acrobat
 
@@ -172,6 +174,7 @@ Huntr: paid SaaS product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [career-ops](https://github.com/career-ops-hq/career-ops) | Open-source AI job search agent with a local job application tracker: scores each job against your CV and tailors your resume, from your terminal. | MIT | ★ 87k |
+| [tivrin-mcp-server](https://github.com/Tivrin/tivrin-mcp-server) | Zero-auth MCP server for live job discovery across 500,000+ openings, role salary benchmarks, employer directories, and visa sponsorship across 28 markets. | MIT |  |
 
 ### Immersive Translate
 
