@@ -1908,6 +1908,7 @@ Scribe: paid SaaS product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [StepForge](https://github.com/Twest2/StepForge) | Turn your clicks into step-by-step guides. A free, local-first desktop app for Windows and Linux: record a task, edit the steps, then export to PDF, Word, Power | Apache-2.0 | ★ 20 |
+| [StepCast](https://github.com/zhanghucheng/stepcast) | Local-first macOS, Windows, and browser SOP & bug repro recorder with 1.85x auto-zoom, on-device PII blur, and offline HTML/Markdown/PDF/GIF export. | MIT |  |
 
 ### Tango
 

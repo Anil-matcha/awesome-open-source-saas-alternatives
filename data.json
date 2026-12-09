@@ -3446,8 +3446,9 @@
     "repo": "Twest2/StepForge",
     "license": "Apache-2.0",
     "description": "Turn your clicks into step-by-step guides. A free, local-first desktop app for Windows and Linux: record a task, edit the steps, then export to PDF, Word, Power"
-   }
-  ]
+   },
+   { "name": "StepCast", "repo": "zhanghucheng/stepcast", "license": "MIT", "description": "Local-first macOS, Windows, and browser SOP & bug repro recorder with 1.85x auto-zoom, on-device PII blur, and offline HTML/Markdown/PDF/GIF export." }
+ ]
  },
  {
   "slug": "folge",
