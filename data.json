@@ -759,6 +759,12 @@
     "repo": "shopnex-ai/shopnex",
     "license": "MIT",
     "description": "Self-hosted store with admin, Liquid-themed storefront, checkout, REST API and webhooks."
+   },
+   {
+    "name": "Openfront E-commerce",
+    "repo": "openshiporg/openfront",
+    "license": "MIT",
+    "description": "Next.js and KeystoneJS commerce platform with a storefront, checkout, inventory, and order management."
    }
   ]
  },
