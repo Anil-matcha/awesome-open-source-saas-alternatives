@@ -579,6 +579,7 @@ Online store platform.
 | [Medusa](https://github.com/medusajs/medusa) | Composable commerce engine. | MIT | ★ 38k |
 | [Saleor](https://github.com/saleor/saleor) | Headless commerce backend. No storefront out of the box. | BSD-3-Clause | ★ 24k |
 | [ShopNex](https://github.com/shopnex-ai/shopnex) | Self-hosted store with admin, Liquid-themed storefront, checkout, REST API and webhooks. | MIT | ★ 406 |
+| [Openfront E-commerce](https://github.com/openshiporg/openfront) | Next.js and KeystoneJS commerce platform with a storefront, checkout, inventory, and order management. | MIT |  |
 
 ### Botika
 
