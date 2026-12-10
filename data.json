@@ -2579,6 +2579,12 @@
     "repo": "yylo-dev/yylo",
     "license": "MIT",
     "description": "Self-hosted orchestration layer for AI coding agents: Kanban, task state, and merge orchestration for Claude Code, Codex, and other CLI agents."
+   },
+   {
+    "name": "Verre",
+    "repo": "EveningStudy/verre",
+    "license": "MIT",
+    "description": "Lightweight (~14 MB) native Rust desktop and web UI for Claude Code, Codex, and 20+ ACP coding CLIs with zero prompt injection and Tailscale remote."
    }
   ]
  },
