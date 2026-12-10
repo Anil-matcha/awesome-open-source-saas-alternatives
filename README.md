@@ -944,6 +944,7 @@ Claude Cowork: paid SaaS product.
 | [open-dots](https://github.com/Anil-matcha/open-dots) | Open-source, self-hosted AI agent workspace and alternative to OpenAI Dots, Meta Muse, Grok Bot, Instinct, Manus Cue, Claude Cowork, and ChatGPT agent. MIT-lice | Apache-2.0 | ★ 7.3k |
 | [Godmode Bot](https://github.com/codextde/godmode-bot) | Desktop app that turns your Claude subscription into persistent agents doing computer work in your own browser, with a vault for passwords and 2FA codes. | MIT |  |
 | [yylo](https://github.com/yylo-dev/yylo) | Self-hosted orchestration layer for AI coding agents: Kanban, task state, and merge orchestration for Claude Code, Codex, and other CLI agents. | MIT | ★ 69 |
+| [Verre](https://github.com/EveningStudy/verre) | Lightweight (~14 MB) native Rust desktop and web UI for Claude Code, Codex, and 20+ ACP coding CLIs with zero prompt injection and Tailscale remote. | MIT |  |
 
 ### Character.AI
 
