@@ -3081,6 +3081,12 @@
     "repo": "AltoRank/altorank",
     "license": "AGPL-3.0",
     "description": "Open-source SEO content software: researches what your buyers search for and drafts sourced articles. Self-host it free."
+   },
+   {
+    "name": "publishr-mcp",
+    "repo": "CancelYourSaas/publishr-mcp",
+    "license": "MIT",
+    "description": "Write, score and publish SEO articles: on-page SEO scoring and an AI-copy check, then save drafts to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook."
    }
   ]
  },
