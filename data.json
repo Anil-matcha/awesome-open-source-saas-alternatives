@@ -1269,6 +1269,12 @@
     "repo": "AltoRank/altorank",
     "license": "AGPL-3.0",
     "description": "Open-source SEO content software: researches what your buyers search for and drafts sourced articles. Self-host it free."
+   },
+   {
+    "name": "seo-mcp",
+    "repo": "CancelYourSaas/seo-mcp",
+    "license": "MIT",
+    "description": "SEO and AI-search MCP server: Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed and AI-visibility checks. Runs locally."
    }
   ]
  },
