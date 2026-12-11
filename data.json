@@ -2121,6 +2121,12 @@
     "repo": "shivam-taneja/yeet",
     "license": "MIT",
     "description": "Free browser extension that auto cross-posts between X and Threads in both directions, with images. Runs locally, no API keys."
+   },
+   {
+    "name": "x-mcp",
+    "repo": "CancelYourSaas/x-mcp",
+    "license": "MIT",
+    "description": "Run your X (Twitter) account from your agent: find top posts and reply chances, draft, schedule and post with your approval. No paid X API."
    }
   ]
  },

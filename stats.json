@@ -1,48 +1,48 @@
 {
   "AppFlowy-IO/AppFlowy": {
-    "stars": 80103,
+    "stars": 80275,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T04:06:47Z"
+    "pushedAt": "2026-12-11T08:25:22Z"
   },
   "toeverything/AFFiNE": {
-    "stars": 82572,
+    "stars": 82785,
     "license": null,
-    "pushedAt": "2026-12-07T17:33:17Z"
+    "pushedAt": "2026-12-11T23:36:02Z"
   },
   "siyuan-note/siyuan": {
-    "stars": 47583,
+    "stars": 47653,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T16:55:26Z"
+    "pushedAt": "2026-12-11T17:00:08Z"
   },
   "logseq/logseq": {
-    "stars": 45809,
+    "stars": 45858,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T16:38:38Z"
+    "pushedAt": "2026-12-11T23:22:47Z"
   },
   "hcengineering/platform": {
-    "stars": 28274,
+    "stars": 28311,
     "license": "EPL-2.0",
     "pushedAt": "2026-11-09T14:14:12Z"
   },
   "mattermost-community/focalboard": {
-    "stars": 26576,
+    "stars": 26580,
     "license": null,
     "pushedAt": "2026-05-18T16:05:00Z"
   },
   "docmost/docmost": {
-    "stars": 22592,
+    "stars": 22643,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T15:54:15Z"
+    "pushedAt": "2026-12-11T19:11:57Z"
   },
   "oxynote/oxynote": {
-    "stars": 741,
+    "stars": 745,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:33:29Z"
+    "pushedAt": "2026-12-11T22:20:56Z"
   },
   "koruworks/mono": {
-    "stars": 71,
+    "stars": 74,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-07T16:41:10Z"
+    "pushedAt": "2026-12-11T19:29:22Z"
   },
   "esmworks/leafdesk": {
     "stars": 9,
@@ -50,67 +50,67 @@
     "pushedAt": "2026-12-06T06:22:39Z"
   },
   "mattermost/mattermost": {
-    "stars": 39819,
+    "stars": 39838,
     "license": null,
-    "pushedAt": "2026-12-07T17:36:19Z"
+    "pushedAt": "2026-12-11T23:32:09Z"
   },
   "RocketChat/Rocket.Chat": {
-    "stars": 46627,
+    "stars": 46562,
     "license": null,
-    "pushedAt": "2026-12-07T17:35:51Z"
+    "pushedAt": "2026-12-11T23:29:40Z"
   },
   "zulip/zulip": {
-    "stars": 26387,
+    "stars": 26432,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T16:33:38Z"
+    "pushedAt": "2026-12-11T17:27:23Z"
   },
   "TryQuiet/quiet": {
-    "stars": 2670,
+    "stars": 2672,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-07T10:12:13Z"
   },
   "jitsi/jitsi-meet": {
-    "stars": 30378,
+    "stars": 30401,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:14:45Z"
+    "pushedAt": "2026-12-11T22:57:33Z"
   },
   "miroslavpejic85/mirotalksfu": {
-    "stars": 3176,
+    "stars": 3179,
     "license": null,
-    "pushedAt": "2026-12-07T17:17:43Z"
+    "pushedAt": "2026-12-11T06:50:26Z"
   },
   "plausible/analytics": {
-    "stars": 30045,
+    "stars": 30082,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T15:03:47Z"
+    "pushedAt": "2026-12-11T13:25:54Z"
   },
   "umami-software/umami": {
-    "stars": 40649,
+    "stars": 40736,
     "license": "MIT",
-    "pushedAt": "2026-12-07T07:51:25Z"
+    "pushedAt": "2026-12-11T23:16:53Z"
   },
   "PostHog/posthog": {
-    "stars": 41415,
+    "stars": 41503,
     "license": null,
-    "pushedAt": "2026-12-07T17:37:20Z"
+    "pushedAt": "2026-12-11T18:35:56Z"
   },
   "matomo-org/matomo": {
-    "stars": 22088,
+    "stars": 22096,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-07T17:25:41Z"
+    "pushedAt": "2026-12-11T23:03:02Z"
   },
   "rybbit-io/rybbit": {
-    "stars": 13448,
+    "stars": 13467,
     "license": "AGPL-3.0",
     "pushedAt": "2026-12-04T00:45:26Z"
   },
   "vinceanalytics/vince": {
-    "stars": 2008,
+    "stars": 2009,
     "license": "AGPL-3.0",
     "pushedAt": "2025-09-01T07:17:47Z"
   },
   "Litlyx/litlyx": {
-    "stars": 1745,
+    "stars": 1744,
     "license": "Apache-2.0",
     "pushedAt": "2025-12-03T16:11:28Z"
   },
@@ -120,99 +120,99 @@
     "pushedAt": "2026-12-02T07:57:29Z"
   },
   "supabase/supabase": {
-    "stars": 115958,
+    "stars": 115902,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:35:58Z"
+    "pushedAt": "2026-12-11T22:08:39Z"
   },
   "appwrite/appwrite": {
-    "stars": 58924,
+    "stars": 58857,
     "license": "BSD-3-Clause",
-    "pushedAt": "2026-12-07T17:36:31Z"
+    "pushedAt": "2026-12-11T23:34:22Z"
   },
   "pocketbase/pocketbase": {
-    "stars": 61629,
+    "stars": 61537,
     "license": "MIT",
     "pushedAt": "2026-10-26T18:07:11Z"
   },
   "supertokens/supertokens-core": {
-    "stars": 15347,
+    "stars": 15353,
     "license": null,
-    "pushedAt": "2026-12-03T13:57:40Z"
+    "pushedAt": "2026-12-11T15:05:14Z"
   },
   "measure-sh/measure": {
-    "stars": 1465,
+    "stars": 1470,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T12:20:17Z"
+    "pushedAt": "2026-12-10T16:03:51Z"
   },
   "nhost/nhost": {
-    "stars": 9403,
+    "stars": 9405,
     "license": "MIT",
-    "pushedAt": "2026-12-07T15:47:35Z"
+    "pushedAt": "2026-12-11T16:25:27Z"
   },
   "coollabsio/coolify": {
-    "stars": 68000,
+    "stars": 68191,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T14:28:11Z"
+    "pushedAt": "2026-12-11T23:05:32Z"
   },
   "dokku/dokku": {
-    "stars": 32257,
+    "stars": 32265,
     "license": "MIT",
-    "pushedAt": "2026-12-07T15:30:43Z"
+    "pushedAt": "2026-12-11T22:43:31Z"
   },
   "caprover/caprover": {
-    "stars": 15207,
+    "stars": 15214,
     "license": null,
     "pushedAt": "2026-12-06T19:42:31Z"
   },
   "Dokploy/dokploy": {
-    "stars": 38940,
+    "stars": 39033,
     "license": null,
-    "pushedAt": "2026-12-07T17:27:07Z"
+    "pushedAt": "2026-12-11T20:54:10Z"
   },
   "kubero-dev/kubero": {
-    "stars": 4486,
+    "stars": 4489,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-13T06:31:12Z"
   },
   "gotempsh/temps": {
-    "stars": 974,
+    "stars": 983,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:25:36Z"
+    "pushedAt": "2026-12-11T22:40:29Z"
   },
   "reliant-labs/forge": {
     "stars": 14,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-05T10:58:08Z"
+    "pushedAt": "2026-12-11T23:23:37Z"
   },
   "keycloak/keycloak": {
-    "stars": 38274,
+    "stars": 38336,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T16:11:51Z"
+    "pushedAt": "2026-12-11T18:20:58Z"
   },
   "ory/kratos": {
-    "stars": 14031,
+    "stars": 14042,
     "license": "Apache-2.0",
     "pushedAt": "2026-07-29T09:30:37Z"
   },
   "teamhanko/hanko": {
-    "stars": 9087,
+    "stars": 9094,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T13:35:19Z"
+    "pushedAt": "2026-12-11T23:37:58Z"
   },
   "casdoor/casdoor": {
-    "stars": 15046,
+    "stars": 15077,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:27:04Z"
+    "pushedAt": "2026-12-11T17:26:29Z"
   },
   "nocodb/nocodb": {
-    "stars": 65692,
+    "stars": 65715,
     "license": null,
-    "pushedAt": "2026-12-07T14:30:54Z"
+    "pushedAt": "2026-12-11T20:03:58Z"
   },
   "bram2w/baserow": {
-    "stars": 6451,
+    "stars": 6543,
     "license": null,
-    "pushedAt": "2026-12-07T16:54:29Z"
+    "pushedAt": "2026-12-11T22:43:45Z"
   },
   "rowflare/rowflare": {
     "stars": 2,
@@ -220,64 +220,64 @@
     "pushedAt": "2026-10-25T19:41:07Z"
   },
   "activepieces/activepieces": {
-    "stars": 25936,
+    "stars": 26029,
     "license": null,
-    "pushedAt": "2026-12-07T17:18:34Z"
+    "pushedAt": "2026-12-11T22:44:16Z"
   },
   "huginn/huginn": {
-    "stars": 50732,
+    "stars": 50759,
     "license": "MIT",
-    "pushedAt": "2026-12-07T05:06:34Z"
+    "pushedAt": "2026-12-11T17:52:55Z"
   },
   "n8n-io/n8n": {
-    "stars": 213398,
+    "stars": 213878,
     "license": null,
-    "pushedAt": "2026-12-07T17:37:31Z"
+    "pushedAt": "2026-12-11T23:25:14Z"
   },
   "bytechefhq/bytechef": {
-    "stars": 1066,
+    "stars": 1068,
     "license": null,
-    "pushedAt": "2026-12-07T17:34:05Z"
+    "pushedAt": "2026-12-11T22:10:12Z"
   },
   "nextcloud/server": {
-    "stars": 37750,
+    "stars": 37793,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T17:33:35Z"
+    "pushedAt": "2026-12-11T22:44:47Z"
   },
   "syncthing/syncthing": {
-    "stars": 91445,
+    "stars": 91583,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-07T03:48:10Z"
+    "pushedAt": "2026-12-11T08:46:00Z"
   },
   "BRF-Tech/filex": {
-    "stars": 179,
+    "stars": 202,
     "license": "MIT",
-    "pushedAt": "2026-12-07T15:30:55Z"
+    "pushedAt": "2026-12-11T23:00:18Z"
   },
   "bitwarden/server": {
-    "stars": 20798,
+    "stars": 20827,
     "license": null,
-    "pushedAt": "2026-12-07T17:36:14Z"
+    "pushedAt": "2026-12-11T21:43:28Z"
   },
   "dani-garcia/vaultwarden": {
-    "stars": 72242,
+    "stars": 72457,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-06T15:52:41Z"
+    "pushedAt": "2026-12-10T21:06:02Z"
   },
   "keepassxreboot/keepassxc": {
-    "stars": 30450,
+    "stars": 30529,
     "license": null,
-    "pushedAt": "2026-12-05T09:06:25Z"
+    "pushedAt": "2026-12-09T18:20:50Z"
   },
   "storytold/photocraft": {
-    "stars": 83506,
+    "stars": 84169,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:34:55Z"
+    "pushedAt": "2026-12-11T23:35:37Z"
   },
   "KDE/krita": {
-    "stars": 10893,
+    "stars": 10936,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-07T16:03:55Z"
+    "pushedAt": "2026-12-11T16:06:24Z"
   },
   "Deftr0y/PeerBrush": {
     "stars": 14,
@@ -285,84 +285,84 @@
     "pushedAt": "2026-11-29T13:46:10Z"
   },
   "penpot/penpot": {
-    "stars": 63262,
+    "stars": 63407,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-07T11:38:55Z"
+    "pushedAt": "2026-12-11T18:30:04Z"
   },
   "ShishirShastry/evora": {
     "stars": 2,
     "license": "MIT",
-    "pushedAt": "2026-12-07T15:11:36Z"
+    "pushedAt": "2026-12-09T20:25:03Z"
   },
   "storytold/filmcraft": {
-    "stars": 19624,
+    "stars": 19781,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T16:04:45Z"
+    "pushedAt": "2026-12-11T23:38:05Z"
   },
   "KDE/kdenlive": {
-    "stars": 6272,
+    "stars": 6293,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-07T05:47:32Z"
+    "pushedAt": "2026-12-11T11:48:06Z"
   },
   "OpenShot/openshot-qt": {
-    "stars": 6882,
+    "stars": 6923,
     "license": null,
-    "pushedAt": "2026-12-07T02:20:03Z"
+    "pushedAt": "2026-12-10T06:42:39Z"
   },
   "storytold/deckcraft": {
-    "stars": 5116,
+    "stars": 5153,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:25:51Z"
+    "pushedAt": "2026-12-11T23:10:50Z"
   },
   "storytold/gridcraft": {
-    "stars": 8075,
+    "stars": 8134,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:10:06Z"
+    "pushedAt": "2026-12-11T23:08:33Z"
   },
   "LibreOffice/core": {
-    "stars": 4745,
+    "stars": 4775,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-07T16:54:31Z"
+    "pushedAt": "2026-12-11T21:55:55Z"
   },
   "ONLYOFFICE/DocumentServer": {
-    "stars": 7201,
+    "stars": 7212,
     "license": "AGPL-3.0",
     "pushedAt": "2026-11-13T11:49:08Z"
   },
   "makeplane/plane": {
-    "stars": 63859,
+    "stars": 64136,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T17:10:01Z"
+    "pushedAt": "2026-12-11T19:56:34Z"
   },
   "Paca-AI/paca": {
-    "stars": 2159,
+    "stars": 2182,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T15:28:27Z"
+    "pushedAt": "2026-12-11T16:27:35Z"
   },
   "wekan/wekan": {
-    "stars": 21186,
+    "stars": 21189,
     "license": "MIT",
-    "pushedAt": "2026-12-07T14:41:01Z"
+    "pushedAt": "2026-12-11T14:26:25Z"
   },
   "twentyhq/twenty": {
-    "stars": 61973,
+    "stars": 62160,
     "license": null,
-    "pushedAt": "2026-12-07T17:36:45Z"
+    "pushedAt": "2026-12-11T23:36:53Z"
   },
   "relaticle/relaticle": {
-    "stars": 1962,
+    "stars": 1971,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T16:47:44Z"
+    "pushedAt": "2026-12-11T23:35:56Z"
   },
   "chatwoot/chatwoot": {
-    "stars": 41135,
+    "stars": 41308,
     "license": null,
-    "pushedAt": "2026-12-07T16:10:15Z"
+    "pushedAt": "2026-12-11T17:01:42Z"
   },
   "melgarafael/DeskcommCRM": {
-    "stars": 5687,
+    "stars": 5724,
     "license": "MIT",
-    "pushedAt": "2026-12-07T17:36:25Z"
+    "pushedAt": "2026-12-11T23:01:28Z"
   },
   "chaskiq/chaskiq": {
     "stars": 3585,
@@ -370,44 +370,44 @@
     "pushedAt": "2026-06-30T17:20:11Z"
   },
   "abhinavxd/libredesk": {
-    "stars": 3270,
+    "stars": 3598,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T06:48:55Z"
+    "pushedAt": "2026-12-10T06:35:04Z"
   },
   "linkcraftstudio/feedlog": {
-    "stars": 214,
+    "stars": 219,
     "license": "MIT",
-    "pushedAt": "2026-12-07T06:43:18Z"
+    "pushedAt": "2026-12-11T03:51:43Z"
   },
   "zammad/zammad": {
-    "stars": 6181,
+    "stars": 6198,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T15:43:36Z"
+    "pushedAt": "2026-12-11T10:30:10Z"
   },
   "calcom/cal.com": {
-    "stars": 50643,
+    "stars": 50751,
     "license": "MIT",
     "pushedAt": "2026-11-13T19:35:07Z"
   },
   "formbricks/formbricks": {
-    "stars": 13344,
+    "stars": 13364,
     "license": null,
-    "pushedAt": "2026-12-07T17:37:05Z"
+    "pushedAt": "2026-12-11T22:23:41Z"
   },
   "LimeSurvey/LimeSurvey": {
-    "stars": 3812,
+    "stars": 3815,
     "license": null,
-    "pushedAt": "2026-12-07T17:30:18Z"
+    "pushedAt": "2026-12-11T15:24:21Z"
   },
   "knadh/listmonk": {
-    "stars": 24604,
+    "stars": 24663,
     "license": "AGPL-3.0",
     "pushedAt": "2026-12-06T02:16:40Z"
   },
   "forwardemail/forwardemail.net": {
-    "stars": 1735,
+    "stars": 1736,
     "license": null,
-    "pushedAt": "2026-12-07T04:20:20Z"
+    "pushedAt": "2026-12-11T13:33:56Z"
   },
   "codelitdev/sendlit": {
     "stars": 4,
@@ -415,49 +415,49 @@
     "pushedAt": "2026-12-07T13:35:26Z"
   },
   "medusajs/medusa": {
-    "stars": 37681,
+    "stars": 37679,
     "license": null,
-    "pushedAt": "2026-12-07T16:34:27Z"
+    "pushedAt": "2026-12-11T20:25:46Z"
   },
   "saleor/saleor": {
-    "stars": 23639,
+    "stars": 23654,
     "license": "BSD-3-Clause",
-    "pushedAt": "2026-12-07T12:12:52Z"
+    "pushedAt": "2026-12-11T16:09:54Z"
   },
   "shopnex-ai/shopnex": {
-    "stars": 406,
+    "stars": 419,
     "license": "MIT",
-    "pushedAt": "2026-12-07T10:16:33Z"
+    "pushedAt": "2026-12-09T16:50:49Z"
   },
   "getlago/lago": {
-    "stars": 10974,
+    "stars": 10987,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T14:26:08Z"
+    "pushedAt": "2026-12-11T07:47:41Z"
   },
   "grafana/grafana": {
-    "stars": 78517,
+    "stars": 78529,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T17:30:51Z"
+    "pushedAt": "2026-12-11T23:38:09Z"
   },
   "SigNoz/signoz": {
-    "stars": 32798,
+    "stars": 32833,
     "license": null,
-    "pushedAt": "2026-12-07T17:34:20Z"
+    "pushedAt": "2026-12-11T18:13:42Z"
   },
   "openobserve/openobserve": {
-    "stars": 23319,
+    "stars": 23396,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T17:36:56Z"
+    "pushedAt": "2026-12-11T23:08:11Z"
   },
   "laurent22/joplin": {
-    "stars": 57510,
+    "stars": 57563,
     "license": null,
-    "pushedAt": "2026-12-07T15:13:38Z"
+    "pushedAt": "2026-12-11T18:46:30Z"
   },
   "streetwriters/notesnook": {
-    "stars": 15017,
+    "stars": 15043,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-07T11:23:16Z"
+    "pushedAt": "2026-12-11T08:17:51Z"
   },
   "Anil-matcha/open-spaces": {
     "stars": 8,
@@ -465,169 +465,169 @@
     "pushedAt": "2026-10-29T11:41:01Z"
   },
   "open-webui/open-webui": {
-    "stars": 160460,
+    "stars": 160838,
     "license": null,
-    "pushedAt": "2026-12-07T17:32:35Z"
+    "pushedAt": "2026-12-11T18:09:54Z"
   },
   "ollama/ollama": {
-    "stars": 189484,
+    "stars": 189894,
     "license": "MIT",
-    "pushedAt": "2026-12-07T14:10:52Z"
+    "pushedAt": "2026-12-11T23:08:17Z"
   },
   "danny-avila/LibreChat": {
-    "stars": 47930,
+    "stars": 48118,
     "license": "MIT",
-    "pushedAt": "2026-12-07T17:37:15Z"
+    "pushedAt": "2026-12-11T23:37:25Z"
   },
   "janhq/jan": {
-    "stars": 46503,
+    "stars": 46611,
     "license": null,
     "pushedAt": "2026-11-23T07:01:13Z"
   },
   "joexk1/JoeBro": {
-    "stars": 108,
+    "stars": 109,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-06T21:54:30Z"
   },
   "continuedev/continue": {
-    "stars": 36634,
+    "stars": 36655,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-03T22:30:19Z"
+    "pushedAt": "2026-12-09T10:05:43Z"
   },
   "TabbyML/tabby": {
-    "stars": 33940,
+    "stars": 33943,
     "license": null,
     "pushedAt": "2026-06-30T20:38:02Z"
   },
   "orbi-build/orbi": {
-    "stars": 264,
+    "stars": 270,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T17:35:39Z"
+    "pushedAt": "2026-12-10T09:50:48Z"
   },
   "Whq02/MercuryCLI": {
-    "stars": 88,
+    "stars": 91,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T14:50:47Z"
+    "pushedAt": "2026-12-11T01:46:19Z"
   },
   "Anil-matcha/Open-Generative-AI": {
-    "stars": 38078,
+    "stars": 38613,
     "license": "MIT",
-    "pushedAt": "2026-12-07T05:39:34Z"
+    "pushedAt": "2026-12-11T15:19:41Z"
   },
   "comfyanonymous/ComfyUI": {
-    "stars": 150353,
+    "stars": 150927,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-07T17:16:19Z"
+    "pushedAt": "2026-12-11T22:25:21Z"
   },
   "AUTOMATIC1111/stable-diffusion-webui": {
-    "stars": 165414,
+    "stars": 165422,
     "license": "AGPL-3.0",
     "pushedAt": "2026-03-02T07:00:53Z"
   },
   "CapSoftware/Cap": {
-    "stars": 26050,
+    "stars": 26234,
     "license": null,
-    "pushedAt": "2026-12-07T17:37:47Z"
+    "pushedAt": "2026-12-11T23:32:55Z"
   },
   "KartikLabhshetwar/better-shot": {
-    "stars": 2480,
+    "stars": 2487,
     "license": null,
     "pushedAt": "2026-10-24T18:22:36Z"
   },
   "excalidraw/excalidraw": {
-    "stars": 137050,
+    "stars": 137272,
     "license": "MIT",
-    "pushedAt": "2026-12-07T17:35:02Z"
+    "pushedAt": "2026-12-11T22:46:04Z"
   },
   "jgraph/drawio": {
-    "stars": 9789,
+    "stars": 9854,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-06T20:41:56Z"
+    "pushedAt": "2026-12-08T22:43:03Z"
   },
   "usebruno/bruno": {
-    "stars": 48771,
+    "stars": 48846,
     "license": "MIT",
-    "pushedAt": "2026-12-07T11:11:53Z"
+    "pushedAt": "2026-12-11T17:55:49Z"
   },
   "hoppscotch/hoppscotch": {
-    "stars": 81059,
+    "stars": 81093,
     "license": "MIT",
     "pushedAt": "2026-11-30T11:15:26Z"
   },
   "alexandrehtrb/Pororoca": {
     "stars": 670,
     "license": null,
-    "pushedAt": "2026-11-26T14:12:56Z"
+    "pushedAt": "2026-12-10T21:03:49Z"
   },
   "opentofu/opentofu": {
-    "stars": 31107,
+    "stars": 31172,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-07T13:07:28Z"
+    "pushedAt": "2026-12-11T18:42:23Z"
   },
   "TryGhost/Ghost": {
-    "stars": 55993,
+    "stars": 56020,
     "license": "MIT",
-    "pushedAt": "2026-12-07T17:33:14Z"
+    "pushedAt": "2026-12-11T23:26:56Z"
   },
   "appsmithorg/appsmith": {
-    "stars": 41350,
+    "stars": 41362,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T16:05:19Z"
+    "pushedAt": "2026-12-11T22:01:46Z"
   },
   "ToolJet/ToolJet": {
-    "stars": 41372,
+    "stars": 41374,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T13:51:11Z"
+    "pushedAt": "2026-12-11T22:34:09Z"
   },
   "windmill-labs/windmill": {
-    "stars": 19013,
+    "stars": 19073,
     "license": null,
-    "pushedAt": "2026-12-07T17:32:58Z"
+    "pushedAt": "2026-12-11T20:38:24Z"
   },
   "metabase/metabase": {
-    "stars": 50825,
+    "stars": 50889,
     "license": null,
-    "pushedAt": "2026-12-07T17:36:35Z"
+    "pushedAt": "2026-12-11T23:37:46Z"
   },
   "apache/superset": {
-    "stars": 75821,
+    "stars": 75887,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:24:29Z"
+    "pushedAt": "2026-12-11T23:34:40Z"
   },
   "dataease/dataease": {
-    "stars": 24769,
+    "stars": 24780,
     "license": null,
-    "pushedAt": "2026-12-07T14:31:44Z"
+    "pushedAt": "2026-12-11T10:53:48Z"
   },
   "Kanaries/graphic-walker": {
-    "stars": 3512,
+    "stars": 3514,
     "license": "Apache-2.0",
     "pushedAt": "2026-12-02T21:15:35Z"
   },
   "meilisearch/meilisearch": {
-    "stars": 60157,
+    "stars": 60193,
     "license": null,
-    "pushedAt": "2026-12-07T10:01:57Z"
+    "pushedAt": "2026-12-10T15:57:15Z"
   },
   "typesense/typesense": {
-    "stars": 27208,
+    "stars": 27228,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-27T12:06:31Z"
   },
   "Unleash/unleash": {
-    "stars": 14369,
+    "stars": 14376,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T15:54:03Z"
+    "pushedAt": "2026-12-11T16:55:07Z"
   },
   "documenso/documenso": {
-    "stars": 16025,
+    "stars": 16069,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T13:10:04Z"
+    "pushedAt": "2026-12-11T17:34:33Z"
   },
   "croffasia/itsaplan": {
-    "stars": 3176,
+    "stars": 3331,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T17:29:20Z"
+    "pushedAt": "2026-12-11T16:16:17Z"
   },
   "SamurAIGPT/geo-checker": {
     "stars": 19,
@@ -635,14 +635,14 @@
     "pushedAt": "2026-08-02T09:37:44Z"
   },
   "AltoRank/altorank": {
-    "stars": 7,
+    "stars": 11,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-06T09:50:49Z"
+    "pushedAt": "2026-12-11T16:39:01Z"
   },
   "every-app/open-seo": {
-    "stars": 29977,
+    "stars": 30389,
     "license": "MIT",
-    "pushedAt": "2026-12-05T00:09:33Z"
+    "pushedAt": "2026-12-09T19:57:54Z"
   },
   "loootai/looot-techstack": {
     "stars": 2,
@@ -650,59 +650,59 @@
     "pushedAt": "2026-11-24T17:30:57Z"
   },
   "valeriansaliou/sonic": {
-    "stars": 21397,
+    "stars": 21402,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-07T04:45:10Z"
+    "pushedAt": "2026-12-07T18:17:03Z"
   },
   "centrifugal/centrifugo": {
-    "stars": 11078,
+    "stars": 11089,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-06T16:31:10Z"
+    "pushedAt": "2026-12-11T08:33:04Z"
   },
   "CoreBunch/Instatic": {
-    "stars": 9182,
+    "stars": 9196,
     "license": "MIT",
-    "pushedAt": "2026-11-27T21:59:53Z"
+    "pushedAt": "2026-12-10T15:57:59Z"
   },
   "fonoster/fonoster": {
-    "stars": 8187,
+    "stars": 8190,
     "license": "MIT",
-    "pushedAt": "2026-12-02T22:34:26Z"
+    "pushedAt": "2026-12-10T18:00:17Z"
   },
   "Openpanel-dev/openpanel": {
-    "stars": 7363,
+    "stars": 7373,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T11:57:57Z"
+    "pushedAt": "2026-12-09T09:27:06Z"
   },
   "Beingpax/VoiceInk": {
-    "stars": 7298,
+    "stars": 7342,
     "license": null,
-    "pushedAt": "2026-12-07T17:04:28Z"
+    "pushedAt": "2026-12-08T14:43:13Z"
   },
   "conrader/plainsay": {
     "stars": 27,
     "license": "MIT",
-    "pushedAt": "2026-12-07T16:02:34Z"
+    "pushedAt": "2026-12-11T23:29:53Z"
   },
   "zachlatta/freeflow": {
-    "stars": 3195,
+    "stars": 3209,
     "license": "MIT",
     "pushedAt": "2026-12-07T08:12:16Z"
   },
   "sunerpy/voltip": {
-    "stars": 150,
+    "stars": 159,
     "license": "AGPL-3.0",
     "pushedAt": "2026-12-06T04:53:48Z"
   },
   "iamarunbrahma/purr": {
-    "stars": 111,
+    "stars": 114,
     "license": "MIT",
-    "pushedAt": "2026-12-04T18:04:45Z"
+    "pushedAt": "2026-12-11T18:06:12Z"
   },
   "dograh-hq/dograh": {
-    "stars": 6352,
+    "stars": 6389,
     "license": "BSD-2-Clause",
-    "pushedAt": "2026-12-07T12:38:54Z"
+    "pushedAt": "2026-12-10T16:57:36Z"
   },
   "Anil-matcha/ai-clipping-comfyui": {
     "stars": 56,
@@ -710,24 +710,24 @@
     "pushedAt": "2026-07-21T08:24:20Z"
   },
   "Anil-matcha/AI-Youtube-Shorts-Generator": {
-    "stars": 6736,
+    "stars": 6777,
     "license": "MIT",
-    "pushedAt": "2026-12-07T07:08:13Z"
+    "pushedAt": "2026-12-11T15:20:49Z"
   },
   "osbytes/reelsaw": {
-    "stars": 33,
+    "stars": 34,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T17:02:06Z"
+    "pushedAt": "2026-12-11T13:12:10Z"
   },
   "usesend/useSend": {
-    "stars": 4851,
+    "stars": 4856,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-11-28T03:07:34Z"
+    "pushedAt": "2026-12-11T22:54:09Z"
   },
   "hyvor/relay": {
     "stars": 934,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-05T15:56:32Z"
+    "pushedAt": "2026-12-11T11:34:52Z"
   },
   "ivre/ivre": {
     "stars": 4236,
@@ -735,29 +735,29 @@
     "pushedAt": "2026-11-20T01:18:43Z"
   },
   "javahuang/SurveyKing": {
-    "stars": 4044,
+    "stars": 4043,
     "license": "MIT",
     "pushedAt": "2026-08-26T00:03:50Z"
   },
   "bigcapitalhq/bigcapital": {
-    "stars": 4300,
+    "stars": 4314,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T16:21:32Z"
+    "pushedAt": "2026-12-11T23:19:39Z"
   },
   "spliit-app/spliit": {
-    "stars": 3110,
+    "stars": 3115,
     "license": "MIT",
-    "pushedAt": "2026-12-03T09:13:58Z"
+    "pushedAt": "2026-12-10T09:12:22Z"
   },
   "oss-apps/split-pro": {
-    "stars": 1513,
+    "stars": 1516,
     "license": "MIT",
-    "pushedAt": "2026-12-03T19:00:54Z"
+    "pushedAt": "2026-12-10T07:57:07Z"
   },
   "Abuarchiv/manawg": {
-    "stars": 2,
+    "stars": 3,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T05:37:37Z"
+    "pushedAt": "2026-12-11T20:21:09Z"
   },
   "serversideup/financial-freedom": {
     "stars": 2946,
@@ -765,12 +765,12 @@
     "pushedAt": "2026-09-28T15:15:59Z"
   },
   "Natively-AI-assistant/natively-cluely-ai-assistant": {
-    "stars": 3470,
+    "stars": 3511,
     "license": null,
-    "pushedAt": "2026-12-07T17:20:26Z"
+    "pushedAt": "2026-12-11T00:58:34Z"
   },
   "iamsrikanthnani/pluely": {
-    "stars": 2817,
+    "stars": 2821,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-26T14:29:19Z"
   },
@@ -785,17 +785,17 @@
     "pushedAt": "2026-07-10T17:26:33Z"
   },
   "usertour/usertour": {
-    "stars": 2342,
+    "stars": 2344,
     "license": null,
-    "pushedAt": "2026-12-03T08:54:29Z"
+    "pushedAt": "2026-12-11T05:16:49Z"
   },
   "SamurAIGPT/Vibe-Workflow": {
-    "stars": 653,
+    "stars": 656,
     "license": "MIT",
     "pushedAt": "2026-09-17T15:37:33Z"
   },
   "SamurAIGPT/social-post": {
-    "stars": 56,
+    "stars": 57,
     "license": null,
     "pushedAt": "2026-07-27T10:24:34Z"
   },
@@ -814,88 +814,93 @@
     "license": "MIT",
     "pushedAt": "2026-10-24T15:12:23Z"
   },
+  "CancelYourSaas/x-mcp": {
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-12-11T23:37:55Z"
+  },
   "brightbeanxyz/brightbean-studio": {
-    "stars": 2705,
+    "stars": 2720,
     "license": "AGPL-3.0",
     "pushedAt": "2026-11-17T13:23:25Z"
   },
   "lzhgus/Capso": {
-    "stars": 1589,
+    "stars": 1603,
     "license": "MIT",
-    "pushedAt": "2026-12-07T02:31:04Z"
+    "pushedAt": "2026-12-11T08:13:20Z"
   },
   "andydunstall/piko": {
-    "stars": 2204,
+    "stars": 2205,
     "license": "MIT",
     "pushedAt": "2026-11-09T04:05:37Z"
   },
   "run-llama/notebookllama": {
-    "stars": 1985,
+    "stars": 1984,
     "license": "MIT",
     "pushedAt": "2026-03-02T08:58:20Z"
   },
   "theaiautomators/insights-lm-public": {
-    "stars": 662,
+    "stars": 664,
     "license": "MIT",
     "pushedAt": "2026-01-16T13:45:31Z"
   },
   "classroomio/classroomio": {
-    "stars": 1755,
+    "stars": 1757,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T16:40:17Z"
+    "pushedAt": "2026-12-11T20:51:45Z"
   },
   "codelitdev/courselit": {
-    "stars": 1312,
+    "stars": 1314,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T14:24:07Z"
+    "pushedAt": "2026-12-11T18:52:56Z"
   },
   "hexdocom/lemonai": {
-    "stars": 1574,
+    "stars": 1575,
     "license": null,
     "pushedAt": "2026-02-03T10:39:31Z"
   },
   "wundergraph/cosmo": {
-    "stars": 1294,
+    "stars": 1295,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T16:19:18Z"
+    "pushedAt": "2026-12-11T19:46:45Z"
   },
   "AFK-surf/open-agent": {
-    "stars": 1078,
+    "stars": 1080,
     "license": "Apache-2.0",
     "pushedAt": "2025-10-10T08:38:46Z"
   },
   "Orkas-AI/Orkas": {
-    "stars": 7702,
+    "stars": 7724,
     "license": "MIT",
-    "pushedAt": "2026-12-06T22:28:56Z"
+    "pushedAt": "2026-12-11T22:55:11Z"
   },
   "PhialsBasement/LibreCrawl": {
-    "stars": 1164,
+    "stars": 1172,
     "license": "MIT",
     "pushedAt": "2026-12-05T23:38:00Z"
   },
   "goposta/posta": {
-    "stars": 653,
+    "stars": 655,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-05T18:44:01Z"
+    "pushedAt": "2026-12-11T19:05:33Z"
   },
   "Anil-matcha/open-agent-connector": {
-    "stars": 2,
+    "stars": 4,
     "license": "Apache-2.0",
     "pushedAt": "2026-12-02T05:50:35Z"
   },
   "Telemetry-Tracker/telemetry-tracker": {
     "stars": 35,
     "license": "MIT",
-    "pushedAt": "2026-12-05T08:50:02Z"
+    "pushedAt": "2026-12-11T08:26:32Z"
   },
   "fclairamb/solidping": {
-    "stars": 79,
+    "stars": 83,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T15:35:16Z"
+    "pushedAt": "2026-12-11T23:37:16Z"
   },
   "captableinc/captable": {
-    "stars": 828,
+    "stars": 829,
     "license": "AGPL-3.0",
     "pushedAt": "2025-06-04T07:53:09Z"
   },
@@ -910,14 +915,14 @@
     "pushedAt": "2026-04-24T23:31:12Z"
   },
   "Anil-matcha/open-dots": {
-    "stars": 7273,
+    "stars": 7297,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T08:13:52Z"
+    "pushedAt": "2026-12-11T14:07:55Z"
   },
   "yylo-dev/yylo": {
     "stars": 69,
     "license": "MIT",
-    "pushedAt": "2026-11-27T14:36:33Z"
+    "pushedAt": "2026-12-11T14:33:35Z"
   },
   "Anil-matcha/open-grok-bot": {
     "stars": 30,
@@ -925,22 +930,22 @@
     "pushedAt": "2026-09-20T05:10:03Z"
   },
   "open-subs/opensubs": {
-    "stars": 193,
+    "stars": 194,
     "license": "AGPL-3.0",
     "pushedAt": "2026-12-01T12:36:42Z"
   },
   "Anil-matcha/Open-AI-Design-Agent": {
-    "stars": 499,
+    "stars": 501,
     "license": "MIT",
     "pushedAt": "2026-10-01T10:58:02Z"
   },
   "Anil-matcha/Open-AI-UGC": {
-    "stars": 480,
+    "stars": 488,
     "license": "MIT",
     "pushedAt": "2026-11-30T05:57:29Z"
   },
   "SamurAIGPT/ai-character-studio": {
-    "stars": 30,
+    "stars": 33,
     "license": null,
     "pushedAt": "2026-10-22T18:29:41Z"
   },
@@ -960,9 +965,9 @@
     "pushedAt": "2026-07-27T10:38:12Z"
   },
   "career-ops-hq/career-ops": {
-    "stars": 87139,
+    "stars": 87996,
     "license": "MIT",
-    "pushedAt": "2026-12-07T15:17:43Z"
+    "pushedAt": "2026-12-11T23:23:03Z"
   },
   "SamurAIGPT/my-podcast": {
     "stars": 14,
@@ -975,12 +980,12 @@
     "pushedAt": "2026-08-02T09:37:40Z"
   },
   "SamurAIGPT/ai-logo-studio": {
-    "stars": 14,
+    "stars": 16,
     "license": null,
     "pushedAt": "2026-07-27T10:39:46Z"
   },
   "SamurAIGPT/resale-photo-enhancer": {
-    "stars": 7,
+    "stars": 8,
     "license": null,
     "pushedAt": "2026-07-27T10:24:58Z"
   },
@@ -990,7 +995,7 @@
     "pushedAt": "2026-08-02T09:37:36Z"
   },
   "SamurAIGPT/old-photo-restore": {
-    "stars": 17,
+    "stars": 18,
     "license": null,
     "pushedAt": "2026-07-27T10:26:07Z"
   },
@@ -1015,7 +1020,7 @@
     "pushedAt": "2026-07-27T10:25:56Z"
   },
   "SamurAIGPT/ai-tryon": {
-    "stars": 19,
+    "stars": 21,
     "license": null,
     "pushedAt": "2026-09-02T15:03:07Z"
   },
@@ -1055,34 +1060,34 @@
     "pushedAt": "2026-08-02T09:37:22Z"
   },
   "SamurAIGPT/ai-saas-starter": {
-    "stars": 30,
+    "stars": 31,
     "license": null,
     "pushedAt": "2026-10-22T18:29:42Z"
   },
   "storytold/vectorcraft": {
-    "stars": 12393,
+    "stars": 12483,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T16:38:08Z"
+    "pushedAt": "2026-12-11T23:36:19Z"
   },
   "storytold/lightcraft": {
-    "stars": 16799,
+    "stars": 16910,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T15:40:20Z"
+    "pushedAt": "2026-12-11T23:08:17Z"
   },
   "storytold/effectcraft": {
-    "stars": 9631,
+    "stars": 9771,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:26:26Z"
+    "pushedAt": "2026-12-11T23:22:13Z"
   },
   "storytold/designcraft": {
-    "stars": 5527,
+    "stars": 5553,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T16:09:33Z"
+    "pushedAt": "2026-12-11T23:09:52Z"
   },
   "storytold/pdfcraft": {
-    "stars": 22709,
+    "stars": 22932,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:10:50Z"
+    "pushedAt": "2026-12-11T23:09:51Z"
   },
   "jurecki007/nyxiontech-tools": {
     "stars": 0,
@@ -1090,12 +1095,12 @@
     "pushedAt": "2026-12-03T08:42:43Z"
   },
   "rohanvijaykumar/paperwing": {
-    "stars": 29,
+    "stars": 36,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T06:21:16Z"
+    "pushedAt": "2026-12-11T22:36:32Z"
   },
   "Open-Capture/OpenCapture": {
-    "stars": 64,
+    "stars": 65,
     "license": "AGPL-3.0",
     "pushedAt": "2026-12-01T04:38:56Z"
   },
@@ -1105,14 +1110,14 @@
     "pushedAt": "2026-11-21T12:27:10Z"
   },
   "Twest2/StepForge": {
-    "stars": 20,
+    "stars": 25,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-06T19:50:25Z"
+    "pushedAt": "2026-12-11T14:30:47Z"
   },
   "replayowl/replayowl": {
     "stars": 3,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-11-22T07:02:13Z"
+    "pushedAt": "2026-12-11T06:15:57Z"
   },
   "zellerhaus/vidfiddle": {
     "stars": 4,
@@ -1125,39 +1130,39 @@
     "pushedAt": "2026-11-20T15:45:25Z"
   },
   "openpurr/openpurr": {
-    "stars": 14,
+    "stars": 15,
     "license": "Apache-2.0",
     "pushedAt": "2026-11-27T18:13:12Z"
   },
   "brekkylab/virtx": {
-    "stars": 140,
+    "stars": 147,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T11:13:40Z"
+    "pushedAt": "2026-12-11T15:37:29Z"
   },
   "qrdxinc/qrdx": {
-    "stars": 45,
+    "stars": 48,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T13:56:55Z"
+    "pushedAt": "2026-12-11T21:55:45Z"
   },
   "NexaFlowFrance/OpenFamily": {
-    "stars": 251,
+    "stars": 256,
     "license": "AGPL-3.0",
     "pushedAt": "2026-12-06T17:59:12Z"
   },
   "e2e-inc/e2e": {
-    "stars": 14863,
+    "stars": 15051,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:27:18Z"
+    "pushedAt": "2026-12-11T23:03:53Z"
   },
   "Kernel-Hunter/boost": {
     "stars": 31,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-01T12:44:48Z"
+    "pushedAt": "2026-12-10T15:15:44Z"
   },
   "OpenImmersive/OpenImmersive-Translator": {
-    "stars": 17,
+    "stars": 18,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-11-19T04:24:14Z"
+    "pushedAt": "2026-12-09T09:56:10Z"
   },
   "reseachrandomv/hookbox": {
     "stars": 0,
@@ -1175,19 +1180,19 @@
     "pushedAt": "2026-11-15T11:24:07Z"
   },
   "gmpetrov/brigade": {
-    "stars": 67,
+    "stars": 69,
     "license": "MIT",
-    "pushedAt": "2026-12-07T12:28:45Z"
+    "pushedAt": "2026-12-11T23:06:41Z"
   },
   "galaxy-io/filament": {
-    "stars": 371,
+    "stars": 376,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T07:23:52Z"
+    "pushedAt": "2026-12-11T20:45:02Z"
   },
   "OrchestratorInc/agent-orchestrator": {
-    "stars": 15553,
+    "stars": 15767,
     "license": "Apache-2.0",
-    "pushedAt": "2026-12-07T17:37:25Z"
+    "pushedAt": "2026-12-11T23:38:25Z"
   },
   "OtaKit/otakit": {
     "stars": 52,
@@ -1200,28 +1205,28 @@
     "pushedAt": "2026-11-27T11:24:42Z"
   },
   "orime-org/breatic": {
-    "stars": 36,
+    "stars": 37,
     "license": null,
-    "pushedAt": "2026-12-07T08:03:33Z"
+    "pushedAt": "2026-12-11T10:58:24Z"
   },
   "AsoBeast/asobeast": {
-    "stars": 217,
+    "stars": 233,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T08:53:31Z"
+    "pushedAt": "2026-12-11T22:49:00Z"
   },
   "jpzk/opensidian": {
-    "stars": 442,
+    "stars": 469,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-07T16:36:59Z"
+    "pushedAt": "2026-12-11T23:12:26Z"
   },
   "Aster-Privacy/Aster-Mail": {
-    "stars": 138,
+    "stars": 141,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-07T17:15:58Z"
+    "pushedAt": "2026-12-11T23:25:27Z"
   },
   "opencoredev/social-sdk": {
-    "stars": 879,
+    "stars": 880,
     "license": "MIT",
-    "pushedAt": "2026-12-07T13:14:54Z"
+    "pushedAt": "2026-12-11T19:52:47Z"
   }
 }
