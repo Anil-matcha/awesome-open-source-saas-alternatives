@@ -1623,6 +1623,12 @@
     "repo": "osbytes/reelsaw",
     "license": "AGPL-3.0",
     "description": "Self-hosted AI clipper: long videos to vertical shorts with face-tracked reframing, verified filler cuts and captions. Runs fully local with Ollama."
+   },
+   {
+    "name": "hookcut-mcp",
+    "repo": "CancelYourSaas/hookcut-mcp",
+    "license": "MIT",
+    "description": "Turn long videos into branded, captioned vertical shorts. Your agent picks and scores the moments from the transcript; clips render on your own computer."
    }
   ]
  },
