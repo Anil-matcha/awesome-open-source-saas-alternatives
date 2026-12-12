@@ -523,6 +523,7 @@ No-code workflow automation.
 | [Huginn](https://github.com/huginn/huginn) | Build agents that monitor and act on your behalf. | MIT | ★ 51k |
 | [n8n](https://github.com/n8n-io/n8n) | Workflow automation with a visual editor. Fair-code, not OSI open source. | Sustainable Use (fair-code) | ★ 213k |
 | [bytechef](https://github.com/bytechefhq/bytechef) | Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapier. | NOASSERTION | ★ 1.1k |
+| [TulipFarm](https://github.com/TulipFarm/tulipfarm) | Open-source workspace where AI agents run business operations: data tables, approval-gated workflows, knowledge and Slack, Google, GitHub and MCP integrations. | AGPL-3.0 |  |
 
 ### Composio
 
