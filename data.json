@@ -374,6 +374,12 @@
     "repo": "bytechefhq/bytechef",
     "license": "NOASSERTION",
     "description": "Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapier."
+   },
+   {
+    "name": "TulipFarm",
+    "repo": "TulipFarm/tulipfarm",
+    "license": "AGPL-3.0",
+    "description": "Open-source workspace where AI agents run business operations: data tables, approval-gated workflows, knowledge and Slack, Google, GitHub and MCP integrations."
    }
   ]
  },
