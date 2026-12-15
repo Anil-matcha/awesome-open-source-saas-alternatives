@@ -22,7 +22,7 @@ dependencies = [
   # MCP SDK and its additional runtime dependencies. 1.30.0 fixes the
   # advisories on 1.26.0 (GHSA-jpw9-pfvf-9f58, GHSA-hvrp-rf83-w775,
   # GHSA-vj7q-gjh5-988w and others); no new dependencies.
-  "mcp==1.30.0",
+  "mcp==2.3.0",
   "annotated-types==0.8.0",
   "attrs==26.1.0",
   "cffi==2.1.1",
@@ -52,7 +52,7 @@ dependencies = [
   "httpcore==1.0.9",
   "idna==3.20",
   "typing-extensions==4.16.0",
-  "websockets==15.0.1",
+  "websockets==17.4",
   # Dexter pointer lane: the dexter-server wire format is msgpack.
   "msgpack==1.2.4",
   "pillow==13.0.0",
