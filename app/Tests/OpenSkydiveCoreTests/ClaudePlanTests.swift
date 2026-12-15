@@ -21,11 +21,11 @@ struct ClaudePlanTests {
     }
 
     @Test func findsOnlyTrustedClaude() {
-        let hit = ClaudePlan.find(path: "/usr/bin", home: "/Users/x", cwd: "/tmp",
+        let hit = ClaudePlan.find(path: "/usr/bin", home: "/fake-home", cwd: "/tmp",
                                   isTrusted: { $0 == "/opt/homebrew/bin/claude" })
         #expect(hit == "/opt/homebrew/bin/claude")
-        #expect(ClaudePlan.find(path: "/usr/bin", home: "/Users/x", cwd: "/tmp", isTrusted: { _ in false }) == nil)
-        #expect(ClaudePlan.find(path: nil, home: "/Users/x", explicit: "relative/claude", cwd: "/tmp",
+        #expect(ClaudePlan.find(path: "/usr/bin", home: "/fake-home", cwd: "/tmp", isTrusted: { _ in false }) == nil)
+        #expect(ClaudePlan.find(path: nil, home: "/fake-home", explicit: "relative/claude", cwd: "/tmp",
                                 isTrusted: { _ in true }) == nil)
     }
 

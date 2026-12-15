@@ -249,9 +249,7 @@ mod tests {
     fn names_the_frame_host_image_in_any_folder_and_case() {
         assert!(is_frame_host_image(r"C:\Windows\System32\ApplicationFrameHost.exe"));
         assert!(is_frame_host_image(r"C:\WINDOWS\system32\applicationframehost.EXE"));
-        assert!(!is_frame_host_image(
-            r"C:\Users\x\AppData\Local\Temp\ApplicationFrameHost.exe.evil"
-        ));
+        assert!(!is_frame_host_image(r"C:\Scratch\Temp\ApplicationFrameHost.exe.evil"));
         assert!(!is_frame_host_image(r"C:\x\NotApplicationFrameHost.exe"));
         assert!(!is_frame_host_image(""));
     }

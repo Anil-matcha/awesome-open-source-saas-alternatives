@@ -71,7 +71,11 @@ def mac_release(tmp_path):
     (app / "MacOS").mkdir(parents=True)
     (app / "Info.plist").write_bytes(
         plistlib.dumps(
-            {"CFBundleIdentifier": "test.openskydive.fake", "CFBundleExecutable": "OpenSkydive", "CFBundleVersion": "9.9"}
+            {
+                "CFBundleIdentifier": "test.openskydive.fake",
+                "CFBundleExecutable": "OpenSkydive",
+                "CFBundleVersion": "9.9",
+            }
         )
     )
     exe = app / "MacOS" / "OpenSkydive"

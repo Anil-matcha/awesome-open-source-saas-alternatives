@@ -219,7 +219,8 @@ def test_download_verifies_and_writes_only_into_folder(gh, feed_dir, key, tmp_pa
     assert Path(out["path"]) == out_dir / "OpenSkydive-macOS.dmg"
     assert Path(out["path"]).read_bytes() == DMG
     assert seen[-1] == len(DMG)
-    assert oct(out_dir.stat().st_mode & 0o777) == "0o700"
+    if sys.platform != "win32":  # Windows reports 0o777 for every directory; access there is by ACL
+        assert oct(out_dir.stat().st_mode & 0o777) == "0o700"
     new = set(tmp_path.rglob("*")) - before
     assert all(p == out_dir.parent or out_dir in p.parents or p == out_dir for p in new), new
     assert sorted(p.name for p in out_dir.iterdir()) == ["OpenSkydive-macOS.dmg"]
