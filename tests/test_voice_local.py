@@ -242,7 +242,7 @@ def test_run_with_a_remote_local_stt_url_exits_with_a_plain_message(tmp_path, mo
     monkeypatch.setenv("OPENSKYDIVE_WHISPER_LOCAL_BASE_URL", "http://203.0.113.7:8178/v1")
     _fake_capture(monkeypatch)
     conf = tmp_path / "c.toml"
-    conf.write_text(f'data_dir = "{tmp_path}"\nruns_dir = "{tmp_path / "runs"}"\n')
+    conf.write_text(f'data_dir = "{tmp_path.as_posix()}"\nruns_dir = "{(tmp_path / "runs").as_posix()}"\n')
     wav = tmp_path / "x.wav"
     write_wav(wav, b"\0\0" * 1600, 16000)
     with pytest.raises(SystemExit, match="must listen on 127.0.0.1"):
@@ -443,7 +443,7 @@ def test_voice_file_with_whisper_local_runs_offline(offline, whisper, tmp_path, 
     script.write_text('press cmd+t\ndone "opened a new tab"\n')
     monkeypatch.setenv("OPENSKYDIVE_FAKE_SCRIPT_FILE", str(script))
     conf = tmp_path / "c.toml"
-    conf.write_text(f'data_dir = "{tmp_path}"\nruns_dir = "{tmp_path / "runs"}"\n')
+    conf.write_text(f'data_dir = "{tmp_path.as_posix()}"\nruns_dir = "{(tmp_path / "runs").as_posix()}"\n')
     _fake_capture(monkeypatch)
     code = main(
         [

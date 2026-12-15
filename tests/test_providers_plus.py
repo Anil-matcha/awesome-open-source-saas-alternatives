@@ -227,7 +227,7 @@ def test_run_dry_run_with_vercel_against_the_fake_gateway(offline, server, monke
     vercel_cfg(monkeypatch, server)
     monkeypatch.setattr("openskydive.act.backend.live_backend", lambda: pytest.fail("unexpected live input"))
     conf = tmp_path / "c.toml"
-    conf.write_text(f'data_dir = "{tmp_path}"\nruns_dir = "{tmp_path / "runs"}"\n')
+    conf.write_text(f'data_dir = "{tmp_path.as_posix()}"\nruns_dir = "{(tmp_path / "runs").as_posix()}"\n')
     _fake_capture(monkeypatch)
     code = main(
         [
@@ -372,7 +372,7 @@ def test_models_command_lists_only_qualifying_models(offline, server, monkeypatc
     """Done check: `openskydive models --provider openrouter --vision --tools`."""
     catalog_cfg(monkeypatch, server, tmp_path)
     conf = tmp_path / "c.toml"
-    conf.write_text(f'data_dir = "{tmp_path}"\n')
+    conf.write_text(f'data_dir = "{tmp_path.as_posix()}"\n')
     assert main(["models", "--config", str(conf), "--provider", "openrouter", "--vision", "--tools"]) == 0
     out = capsys.readouterr().out
     assert "openrouter:google/gemini-3.1-flash-lite" in out

@@ -8,11 +8,8 @@ planner is the scripted fake provider and the test plays the client.
 import asyncio
 import json
 from contextlib import asynccontextmanager
-from tempfile import TemporaryDirectory
 
 import pytest
-from websockets.asyncio.client import unix_connect
-from websockets.asyncio.server import unix_serve
 
 from openskydive import draw
 from openskydive.brain.prompt import DRAW_SECTION, DRAW_VISIBLE_NOTE, GUIDE_PROMPT, GUIDE_PROMPT_V1, system_prompt
@@ -32,6 +29,7 @@ from openskydive.server import Hub
 
 from test_elements import FIELD, RESULT, SEARCH, SEND, W, H, payload, table
 from test_server import frame, send, until
+from ws_test_server import socket_dir, ws_connection
 
 
 def cmd(line, **kw):
@@ -280,9 +278,9 @@ def test_repeated_draw_feedback_is_dropped():
 # ----------------------------------------------------------------- prompts
 def test_prompts_offer_drawing_only_to_clients_that_draw():
     assert DRAW_SECTION in system_prompt() and DRAW_SECTION not in system_prompt(draw=False)
-    guide = system_prompt(guide=True)
+    guide = system_prompt(guide=True, platform="macos")
     assert guide == GUIDE_PROMPT and 'answer "text"' in guide and "Start with answer" in guide
-    assert system_prompt(guide=True, draw=False) == GUIDE_PROMPT_V1
+    assert system_prompt(guide=True, draw=False, platform="macos") == GUIDE_PROMPT_V1
     assert DRAW_VISIBLE_NOTE in system_prompt(draw_visible=True) and DRAW_VISIBLE_NOTE not in system_prompt()
     assert DRAW_VISIBLE_NOTE not in system_prompt(draw=False, draw_visible=True)
     assert "box #N" in system_prompt(guide=True, elements=True) and "box #N" not in system_prompt(
@@ -294,9 +292,8 @@ def test_prompts_offer_drawing_only_to_clients_that_draw():
 @asynccontextmanager
 async def client(mode="guide", capabilities=("ax.query", "ax.elements", "draw", "draw.visible"), target="FixtureApp"):
     hub = Hub(Config(provider="fake", decider="fake", stt="fake:search"))
-    with TemporaryDirectory(dir="/tmp") as tmp:
-        path = tmp + "/ws"
-        async with unix_serve(hub.websocket, path), unix_connect(path, uri="ws://localhost/v1/session") as ws:
+    with socket_dir() as tmp:
+        async with ws_connection(hub.websocket, tmp + "/ws") as ws:
             create = dict(mode=mode, modes=["dry-run", "background", mode], capabilities=list(capabilities))
             if target:
                 create["target_app"] = target
@@ -363,7 +360,8 @@ def test_a_client_without_draw_gets_only_v1_lines(monkeypatch):
             await until(ws, "task.updated", state="done")
             assert lines == ["circle 40 18 12", 'say "done"']
             prompt = planner.calls[0]["messages"][0].content
-            assert prompt == GUIDE_PROMPT_V1 or prompt.startswith(GUIDE_PROMPT_V1[:200])
+            expected = system_prompt(guide=True, draw=False)  # the brain's own platform, as the session resolves it
+            assert prompt == expected or prompt.startswith(expected[:200])
 
     asyncio.run(run())
 
