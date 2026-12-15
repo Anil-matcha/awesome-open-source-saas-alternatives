@@ -342,7 +342,11 @@ PERM_PANES = {
         "Screen & System Audio Recording",
         "OpenSkydive cannot see the screen, so the model gets no frames.",
     ),
-    "Accessibility": ("Privacy_Accessibility", "Accessibility", "OpenSkydive cannot press buttons or type in live mode."),
+    "Accessibility": (
+        "Privacy_Accessibility",
+        "Accessibility",
+        "OpenSkydive cannot press buttons or type in live mode.",
+    ),
     "Input Monitoring": (
         "Privacy_ListenEvent",
         "Input Monitoring",

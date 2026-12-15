@@ -63,7 +63,14 @@ def get_provider(spec: str, config: Config | None = None) -> Provider:
     mod_name = VENDORS.get(vendor)
     if mod_name is None:
         raise ValueError(f"unknown provider vendor {vendor!r}; known: {', '.join(sorted(VENDORS))}")
-    if not model and vendor not in ("fake", "chatgpt", "codex", "claudecode", "claude-code", "claude-plan"):  # chatgpt: = Codex's default model
+    if not model and vendor not in (
+        "fake",
+        "chatgpt",
+        "codex",
+        "claudecode",
+        "claude-code",
+        "claude-plan",
+    ):  # chatgpt: = Codex's default model
         raise ValueError(f"provider spec {spec!r} needs a model, e.g. {vendor}:<model>")
     try:
         module = importlib.import_module(f"{__name__}.{mod_name}")
