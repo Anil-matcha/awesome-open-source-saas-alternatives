@@ -1,0 +1,38 @@
+<!--
+  OpenSkydive for Windows: the client binary and the bundled brain (a standalone
+  CPython with the brain and its pinned dependencies). WiX Toolset 5, built by
+  build-msi.ps1, which stages the files and passes the two variables below.
+  Per-machine install into Program Files; bin\ goes on PATH.
+
+  Not built or installed on a real machine yet (see ../README.md).
+-->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package
+      Name="OpenSkydive"
+      Manufacturer="OpenSkydive"
+      Version="$(var.Version)"
+      UpgradeCode="8CE23E8A-4ACA-422D-93C7-FC73103F1D20"
+      Scope="perMachine"
+      Compressed="yes">
+    <MajorUpgrade DowngradeErrorMessage="A newer version of OpenSkydive is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="OpenSkydive" />
+    </StandardDirectory>
+
+    <!-- Everything build-msi.ps1 staged: bin\, brain\, openskydive-brain.cmd, LICENSE. -->
+    <ComponentGroup Id="Staged" Directory="INSTALLFOLDER">
+      <Files Include="$(var.StageDir)\**" />
+    </ComponentGroup>
+
+    <Component Id="PathEntry" Directory="INSTALLFOLDER" Guid="5B0D6E43-2C55-4B7A-9E0E-4C1E8F0B9A21">
+      <Environment Id="OpenSkydivePath" Name="PATH" Value="[INSTALLFOLDER]bin" Permanent="no" Part="last" Action="set" System="yes" />
+    </Component>
+
+    <Feature Id="Main" Title="OpenSkydive" Level="1">
+      <ComponentGroupRef Id="Staged" />
+      <ComponentRef Id="PathEntry" />
+    </Feature>
+  </Package>
+</Wix>

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=OpenSkydive
+Comment=Open-source computer-use agent: full screen by default, Private mode for one app
+Exec=openskydive
+Icon=openskydive
+Terminal=true
+Categories=Utility;

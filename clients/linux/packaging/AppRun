@@ -1,0 +1,45 @@
+#!/bin/sh
+# OpenSkydive AppImage entry point.
+#
+#   OpenSkydive.AppImage [client flags]   start the brain on 127.0.0.1:8765 if
+#                                      none is running, then the client
+#   OpenSkydive.AppImage brain [flags]    run only the brain (loopback)
+#   OpenSkydive.AppImage client [flags]   run only the client
+#
+# Client flags: openskydive-linux --help. Dry-run is the default mode; full
+# screen is the default capture, --private NAME binds one app instead.
+set -eu
+HERE="$(dirname "$(readlink -f "$0")")"
+PY="$HERE/python/bin/python3"
+CLIENT="$HERE/usr/bin/openskydive-linux"
+export PYTHONNOUSERSITE=1
+
+brain() {
+  exec "$PY" -I -c 'import sys; from openskydive.cli import main; sys.argv[0] = "openskydive-brain"; sys.exit(main())' serve --host 127.0.0.1 "$@"
+}
+
+listening() {
+  "$PY" -I -c 'import socket, sys; s = socket.socket(); s.settimeout(0.3); sys.exit(s.connect_ex(("127.0.0.1", 8765)))'
+}
+
+case "${1:-}" in
+  brain) shift; brain "$@" ;;
+  client) shift; exec "$CLIENT" "$@" ;;
+esac
+
+if listening; then
+  exec "$CLIENT" "$@"
+fi
+( brain ) &
+BRAIN=$!
+trap 'kill "$BRAIN" 2>/dev/null || true' EXIT INT TERM
+i=0
+until listening; do
+  i=$((i + 1))
+  if [ "$i" -gt 100 ] || ! kill -0 "$BRAIN" 2>/dev/null; then
+    echo "the brain did not start" >&2
+    exit 1
+  fi
+  sleep 0.1
+done
+"$CLIENT" "$@"

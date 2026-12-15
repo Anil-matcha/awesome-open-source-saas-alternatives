@@ -1,0 +1,288 @@
+# The merge gate. Every pull request and every push to main runs the same
+# checks as `make ci` (CONTRIBUTING.md), one job per part, so each job name is
+# a short, stable required check: lint, schema, python-*, rust-*, linux-e2e,
+# swift, install, gitleaks, audit, workflows, leak-scan, dependency-review.
+# Read-only token, no secrets, no pull_request_target, actions pinned by commit.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  RUST_TOOLCHAIN: "1.98.1"
+  PYTHONDONTWRITEBYTECODE: "1"
+  CARGO_TERM_COLOR: never
+
+jobs:
+  lint:
+    name: lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Rust toolchain (pinned)
+        run: rustup toolchain install "$RUST_TOOLCHAIN" --profile minimal --component rustfmt --no-self-update
+      - name: ruff, ruff format, cargo fmt; mypy count (report only)
+        run: make ci-lint
+
+  schema:
+    name: schema
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Protocol schema and its examples validate; brain frames match it
+        run: make ci-schema
+
+  python:
+    name: python-${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: macos, os: macos-latest }
+          - { name: ubuntu, os: ubuntu-latest }
+          - { name: windows, os: windows-latest }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Tests with coverage (floor on macOS)
+        if: runner.os != 'Windows'
+        run: make ci-python
+      # The Makefile uses .venv/bin; Windows runs the same install and tests.
+      # Tests that cannot pass on Windows yet are skipped one by one in tests/conftest.py.
+      - name: Tests (Windows)
+        if: runner.os == 'Windows'
+        run: |
+          python -m pip install --disable-pip-version-check -e ".[dev]"
+          python -m pytest -p no:cacheprovider
+
+  rust:
+    name: rust-${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: macos, os: macos-latest }
+          - { name: ubuntu, os: ubuntu-latest }
+          - { name: windows, os: windows-latest }
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Rust toolchain (pinned)
+        run: |
+          rustup toolchain install "$RUST_TOOLCHAIN" --profile minimal --component clippy --no-self-update
+          rustup target add x86_64-pc-windows-msvc --toolchain "$RUST_TOOLCHAIN"
+      - name: Clippy (warnings are errors) and every client test, end to end with the real brain
+        if: runner.os != 'Windows'
+        run: make ci-rust
+      - name: Clippy and client tests (Windows)
+        if: runner.os == 'Windows'
+        run: |
+          python -m pip install --disable-pip-version-check -e ".[dev]"
+          OPENSKYDIVE_PYTHON="$(python -c 'import sys; print(sys.executable)')"
+          export OPENSKYDIVE_PYTHON
+          rustup run "$RUST_TOOLCHAIN" cargo clippy --locked --manifest-path clients/Cargo.toml --workspace --all-targets -- -D warnings
+          rustup run "$RUST_TOOLCHAIN" cargo test --locked --manifest-path clients/Cargo.toml
+      - name: Windows end to end on the runner's desktop (fixture app, UI Automation, capture, hooks)
+        if: runner.os == 'Windows'
+        env:
+          OPENSKYDIVE_WINDOWS_E2E: "1"
+        run: rustup run "$RUST_TOOLCHAIN" cargo test --locked --manifest-path clients/Cargo.toml -p openskydive-windows --test e2e_windows -- --test-threads=1 --nocapture
+
+  # The Linux client's real backends against a virtual display, and the
+  # AppImage build (never uploaded). Linux only, so no make target.
+  linux-e2e:
+    name: linux-e2e
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: System packages (virtual display, accessibility bus, GTK, PipeWire headers)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends xvfb at-spi2-core dbus dbus-x11 \
+            python3-gi gir1.2-gtk-3.0 libpipewire-0.3-dev clang
+      - name: Install the brain for the client run
+        run: |
+          python -m pip install --disable-pip-version-check -e ".[dev]"
+          echo "OPENSKYDIVE_PYTHON=$(python -c 'import sys; print(sys.executable)')" >> "$GITHUB_ENV"
+      - name: Rust toolchain (pinned)
+        run: |
+          rustup toolchain install "$RUST_TOOLCHAIN" --profile minimal --no-self-update
+          rustup default "$RUST_TOOLCHAIN"
+      - name: Real X11 and AT-SPI backends against Xvfb and two GTK windows
+        run: clients/linux/scripts/e2e.sh
+      - name: Wayland capture build (PipeWire)
+        run: cargo build --locked --manifest-path clients/Cargo.toml -p openskydive-linux --features pipewire
+      - name: AppImage with the bundled brain (built, never uploaded)
+        run: clients/linux/packaging/build-appimage.sh
+
+  swift:
+    name: swift
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Toolchain
+        run: |
+          sw_vers
+          swift --version
+      - name: swift build and swift test
+        run: make ci-swift
+
+  # A clean Mac, the way a user starts: one command, then the doctor. CI only:
+  # it writes the app's settings, so `make ci` never runs it on a dev machine.
+  install:
+    name: install
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: One-command install (brain and OpenSkydive.app, debug build)
+        run: scripts/install.sh --debug
+      - name: Doctor runs
+        run: make doctor
+
+  gitleaks:
+    name: gitleaks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Secrets in the full history
+        run: make ci-secrets
+
+  audit:
+    name: audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: pip-audit on every pin and lock; cargo-deny (advisories, licenses, crates.io only)
+        run: make ci-deps
+
+  workflows:
+    name: workflows
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: actionlint, zizmor and the workflow policy
+        run: make ci-workflows
+
+  leak-scan:
+    name: leak-scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: No machine paths or personal emails in the tree
+        run: make ci-leaks
+
+  dependency-review:
+    name: dependency-review
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - name: New dependencies with a high or critical advisory, or a license outside the list, fail
+        uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec  # v5.0.1
+        with:
+          fail-on-severity: high
+          allow-licenses: MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC, MPL-2.0, PSF-2.0, Python-2.0, Unicode-3.0, Unlicense, 0BSD, Zlib, CC0-1.0, IJG
+          comment-summary-in-pr: never
+
+  # Build only, never published: needs the standalone Python archive and its
+  # SHA-256 as repository variables (OPENSKYDIVE_PY_URL, OPENSKYDIVE_PY_SHA256).
+  msi:
+    name: msi
+    runs-on: windows-latest
+    timeout-minutes: 30
+    if: vars.OPENSKYDIVE_PY_URL != '' && vars.OPENSKYDIVE_PY_SHA256 != ''
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Rust toolchain (pinned)
+        shell: bash
+        run: |
+          rustup toolchain install "$RUST_TOOLCHAIN" --profile minimal --no-self-update
+          rustup default "$RUST_TOOLCHAIN"
+      - name: Build the MSI
+        shell: pwsh
+        env:
+          PY_URL: ${{ vars.OPENSKYDIVE_PY_URL }}
+          PY_SHA256: ${{ vars.OPENSKYDIVE_PY_SHA256 }}
+        run: clients/windows/packaging/build-msi.ps1 -PythonUrl "$env:PY_URL" -PythonSha256 "$env:PY_SHA256"

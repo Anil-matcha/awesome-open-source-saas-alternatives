@@ -1,0 +1,126 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openskydive"
+version = "0.1.0"
+description = "Open-source, model-agnostic voice-and-screen computer-use agent for macOS, with an experimental Windows CLI"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Open Skydive contributors" }]
+classifiers = [
+  "Operating System :: MacOS :: MacOS X",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+]
+# Exact pins on purpose: this tool injects input into your computer, so the
+# dependency set is fixed and reviewed. Bump deliberately.
+dependencies = [
+  # MCP SDK and its additional runtime dependencies. 1.30.0 fixes the
+  # advisories on 1.26.0 (GHSA-jpw9-pfvf-9f58, GHSA-hvrp-rf83-w775,
+  # GHSA-vj7q-gjh5-988w and others); no new dependencies.
+  "mcp==1.30.0",
+  "annotated-types==0.8.0",
+  "attrs==26.1.0",
+  "cffi==2.1.1",
+  "pycparser==3.12",
+  "click==8.5.1",
+  "cryptography==51.0.1",
+  "httpx-sse==0.4.3",
+  "jsonschema==4.26.0",
+  "jsonschema-specifications==2025.9.1",
+  "pydantic==2.14.4",
+  "pydantic-core==2.50.5",
+  "pydantic-settings==2.16.4",
+  "pyjwt==2.15.1",
+  "python-dotenv==1.2.4",
+  "python-multipart==0.0.34",
+  "referencing==0.37.0",
+  "rpds-py==2026.9.1",
+  "sse-starlette==3.8.0",
+  "starlette==1.10.0",
+  "typing-inspection==0.4.5",
+  "uvicorn==0.57.0",
+
+  "httpx==0.29.0",
+  "anyio==4.16.0",
+  "certifi==2026.11.20",
+  "h11==0.16.0",
+  "httpcore==1.0.9",
+  "idna==3.20",
+  "typing-extensions==4.16.0",
+  "websockets==15.0.1",
+  # Dexter pointer lane: the dexter-server wire format is msgpack.
+  "msgpack==1.2.4",
+  "pillow==13.0.0",
+  "mss==10.2.0",
+  "pyobjc-core==13.1; sys_platform == 'darwin'",
+  "pyobjc-framework-Cocoa==13.1; sys_platform == 'darwin'",
+  "pyobjc-framework-Quartz==13.1; sys_platform == 'darwin'",
+  "pyobjc-framework-ScreenCaptureKit==13.1; sys_platform == 'darwin'",
+  "pyobjc-framework-ApplicationServices==13.1; sys_platform == 'darwin'",
+  "pyobjc-framework-AVFoundation==13.1; sys_platform == 'darwin'",
+  "pyobjc-framework-CoreMedia==13.1; sys_platform == 'darwin'",
+  "pyobjc-framework-CoreAudio==13.1; sys_platform == 'darwin'",
+  "pyobjc-framework-CoreText==13.1; sys_platform == 'darwin'",
+]
+
+[project.optional-dependencies]
+# Live microphone input. Not needed for --voice-file.
+voice = ["sounddevice==0.5.6"]
+# coverage: the CI gate's coverage floor (make ci-python); no dependencies of its own.
+dev = ["pytest==9.2.0", "iniconfig==2.3.1", "packaging==26.4", "pluggy==1.7.0", "pygments==2.21.0",
+       "coverage==7.18.0"]
+
+[project.scripts]
+openskydive = "openskydive.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+# tested_models.json: the providers catalog. update_keys.json: public keys that
+# sign the update manifest (design: src/openskydive/update.py).
+openskydive = ["tested_models.json", "update_keys.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+# CI gate (make ci, docs in CONTRIBUTING.md). Ruff runs on every Python file in
+# the repo; files ignored by git are skipped.
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+# Correctness first: syntax and runtime errors, undefined and unused names,
+# likely bugs (bugbear) and invalid characters. Style is ruff format's job.
+select = ["E4", "E7", "E9", "F", "B", "PLE"]
+# zip() without strict= is fine here: every zip in this code pairs lists built together.
+# E741 (a variable named `l`) is style, not a bug.
+ignore = ["B905", "E741"]
+
+[tool.ruff.format]
+line-ending = "lf"
+
+# Type check in report-only mode (make ci-types prints the count, never fails)
+# until the count reaches zero; then make ci-lint runs it as a gate.
+[tool.mypy]
+python_version = "3.11"
+files = ["src/openskydive"]
+ignore_missing_imports = true
+warn_unused_configs = true
+
+[tool.coverage.run]
+source = ["openskydive"]
+branch = false
+data_file = ".scratch/coverage/.coverage"
+
+[tool.coverage.report]
+precision = 2
+show_missing = false
+skip_covered = true

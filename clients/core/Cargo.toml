@@ -1,0 +1,13 @@
+[package]
+name = "openskydive-client-core"
+description = "Shared core of the OpenSkydive Windows and Linux clients: protocol, session, safety, privacy filters, fakes"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+tungstenite.workspace = true

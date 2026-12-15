@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- The bundled brain (OpenSkydive.app/Contents/Resources/brain/python/bin/python3)
+	     runs with the hardened runtime and no extra entitlements: it never
+	     opens the microphone or the camera, and its libraries carry the same
+	     signature as the app. scripts/dmg_brain.py adds
+	     com.apple.security.cs.disable-library-validation for ad-hoc builds only,
+	     because an ad-hoc signature has no team ID to match. -->
+</dict>
+</plist>

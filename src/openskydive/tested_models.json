@@ -1,0 +1,8 @@
+{
+  "about": "Models that passed the OpenSkydive benchmark (item 395). openskydive models marks them 'tested with OpenSkydive'. Add an id only after it passes the benchmark.",
+  "updated": "2026-12-15",
+  "models": {
+    "openrouter": [],
+    "vercel": []
+  }
+}

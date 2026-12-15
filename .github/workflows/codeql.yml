@@ -1,0 +1,52 @@
+# CodeQL on every pull request, every push to main and weekly, for every
+# language here that CodeQL reads: Python, Rust, Swift and the workflows
+# themselves. Results go to code scanning. Required checks: codeql-python,
+# codeql-rust, codeql-swift, codeql-actions.
+name: CodeQL
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: codeql-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  analyze:
+    name: codeql-${{ matrix.language }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    permissions:
+      contents: read          # read the code
+      security-events: write  # upload results to code scanning
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { language: python, os: ubuntu-latest, build-mode: none }
+          - { language: rust, os: ubuntu-latest, build-mode: none }
+          - { language: actions, os: ubuntu-latest, build-mode: none }
+          - { language: swift, os: macos-latest, build-mode: manual }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: github/codeql-action/init@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea  # v4.39.4
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: ${{ matrix.build-mode }}
+          queries: security-and-quality
+      - name: Build the Swift package
+        if: matrix.language == 'swift'
+        run: swift build --package-path app
+      - uses: github/codeql-action/analyze@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea  # v4.39.4
+        with:
+          category: /language:${{ matrix.language }}

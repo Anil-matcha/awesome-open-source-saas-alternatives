@@ -1,0 +1,2 @@
+# cargo fmt (make fmt; make ci-lint checks it). Same line length as the Python code.
+max_width = 120
