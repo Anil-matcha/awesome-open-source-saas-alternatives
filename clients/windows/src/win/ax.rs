@@ -32,6 +32,12 @@ use super::probe;
 use crate::uia::{self, Patterns, UiaAct, UiaElement, property};
 use crate::winlist;
 
+/// A BSTR as text. windows-rs 0.101 dropped `Display` for BSTR (so `to_string()`
+/// no longer compiles); the UTF-16 units it derefs to decode on every version.
+fn bstr_string(s: &BSTR) -> String {
+    String::from_utf16_lossy(s)
+}
+
 // The pure module's ids are the SDK's: checked when this compiles for Windows.
 const _: () = {
     assert!(UIA_BoundingRectanglePropertyId.0 == property::BOUNDING_RECTANGLE);
@@ -93,9 +99,9 @@ impl WinAx {
             let mut out = UiaElement {
                 handle: self.store.len(),
                 control_type,
-                name: e.CachedName().map(|s| s.to_string()).unwrap_or_default(),
-                automation_id: e.CachedAutomationId().map(|s| s.to_string()).unwrap_or_default(),
-                help_text: e.CachedHelpText().map(|s| s.to_string()).unwrap_or_default(),
+                name: e.CachedName().map(|s| bstr_string(&s)).unwrap_or_default(),
+                automation_id: e.CachedAutomationId().map(|s| bstr_string(&s)).unwrap_or_default(),
+                help_text: e.CachedHelpText().map(|s| bstr_string(&s)).unwrap_or_default(),
                 is_enabled: e.CachedIsEnabled().map(|b| b.as_bool()).unwrap_or(false),
                 is_password,
                 process_id: e.CachedProcessId().unwrap_or(0) as u32,
@@ -113,7 +119,7 @@ impl WinAx {
                 && let Ok(p) = e.GetCurrentPatternAs::<IUIAutomationValuePattern>(UIA_ValuePatternId)
                 && let Ok(v) = p.CurrentValue()
             {
-                out.value = Some(uia::clip_value(&v.to_string()));
+                out.value = Some(uia::clip_value(&bstr_string(&v)));
             }
             if depth < MAX_DEPTH
                 && self.store.len() < MAX_NODES
@@ -220,7 +226,7 @@ impl Accessibility for WinAx {
                 {
                     return Err("bad_command: the field is read-only".into());
                 }
-                p.and_then(|p| p.CurrentValue().ok()).map(|v| v.to_string())
+                p.and_then(|p| p.CurrentValue().ok()).map(|v| bstr_string(&v))
             }
         } else {
             None
