@@ -308,6 +308,14 @@ fn full_screen_capture_sends_the_primary_display() {
     if !enabled() {
         return;
     }
+    // GitHub-hosted Windows workers crash inside the OS monitor-capture API.
+    // Keep this hardware-dependent check available on an interactive desktop.
+    if std::env::var_os("GITHUB_ACTIONS").is_some()
+        && std::env::var("OPENSKYDIVE_WINDOWS_MONITOR_CAPTURE_E2E").as_deref() != Ok("1")
+    {
+        eprintln!("skipped: set OPENSKYDIVE_WINDOWS_MONITOR_CAPTURE_E2E=1 on an interactive desktop");
+        return;
+    }
     win::init().unwrap();
     let mut b = win::backends(None).unwrap();
     let bounds = b.capture.display_bounds(1).unwrap();
