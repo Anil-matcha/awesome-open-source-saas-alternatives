@@ -1,5 +1,6 @@
 import asyncio
 import json
+import sys
 
 from openskydive.providers import claude_code as cc
 from openskydive.providers import get_provider
@@ -27,7 +28,10 @@ def test_user_message_has_image_block():
 
 
 def test_delta_text():
-    ev = {"type": "stream_event", "event": {"type": "content_block_delta", "delta": {"type": "text_delta", "text": "click 1 2\n"}}}
+    ev = {
+        "type": "stream_event",
+        "event": {"type": "content_block_delta", "delta": {"type": "text_delta", "text": "click 1 2\n"}},
+    }
     assert cc.delta_text(ev) == "click 1 2\n"
     assert cc.delta_text({"type": "assistant"}) == ""
 
@@ -38,13 +42,25 @@ def test_vendor_resolves():
 
 
 def test_stream_with_fake_cli(tmp_path, monkeypatch):
-    script = tmp_path / "claude"
-    script.write_text(
-        "#!/bin/sh\ncat >/dev/null\n"
-        'printf "%s\\n" \'{"type":"stream_event","event":{"type":"content_block_delta","delta":{"type":"text_delta","text":"click 5 6\\n"}}}\'\n'
-        'printf "%s\\n" \'{"type":"result","is_error":false,"result":"click 5 6\\n"}\'\n'
+    # A portable fake CLI: a Python script, started through a shebang on POSIX
+    # and through a .cmd shim on Windows (which cannot execute a script directly).
+    body = (
+        "import json, sys\n"
+        "sys.stdin.read()\n"
+        'for ev in ({"type": "stream_event", "event": {"type": "content_block_delta",'
+        ' "delta": {"type": "text_delta", "text": "click 5 6\\n"}}},'
+        ' {"type": "result", "is_error": False, "result": "click 5 6\\n"}):\n'
+        "    print(json.dumps(ev), flush=True)\n"
     )
-    script.chmod(0o755)
+    impl = tmp_path / "fake_claude.py"
+    impl.write_text(body)
+    if sys.platform == "win32":
+        script = tmp_path / "claude.cmd"
+        script.write_text(f'@"{sys.executable}" "{impl}" %*\r\n')
+    else:
+        script = tmp_path / "claude"
+        script.write_text(f"#!{sys.executable}\n{body}")
+        script.chmod(0o755)
     monkeypatch.setattr(cc, "find_claude", lambda *a, **k: str(script))
 
     async def go():

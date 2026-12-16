@@ -84,7 +84,8 @@ def test_gate_uses_the_clients_platform_not_the_brains():
     assert mac.rule_check(parse_line("press shift+del")) is None
     for line in ("press alt+f4", "press win+r", "press win+l"):
         assert win.rule_check(parse_line(line)) is None, line
-    assert win.rule_check(parse_line("press cmd+delete")).action == "confirm", "macOS rules still hold"
+    # backspace is the "delete" key on every host (a Windows host reads a literal "delete" as forward delete).
+    assert win.rule_check(parse_line("press cmd+backspace")).action == "confirm", "macOS rules still hold"
     # A Windows client's typed text goes through the Windows shell deny rules.
     assert win.rule_check(parse_line('type "del /f /s /q *"')).action == "deny"
     assert mac.rule_check(parse_line('type "del /f /s /q *"')) is None
