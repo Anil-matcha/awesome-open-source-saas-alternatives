@@ -4820,5 +4820,19 @@
     "description": "Automated invoice payment reminder emails for Django, sent on a schedule via the Mailtrap Email API."
    }
   ]
+ },
+ {
+  "slug": "tradingview",
+  "name": "TradingView",
+  "category": "Finance",
+  "description": "TradingView: paid SaaS product.",
+  "alternatives": [
+   {
+    "name": "Kandle",
+    "repo": "Kernel-Hunter/kandle",
+    "license": "MIT",
+    "description": "Browser charting app for crypto, stocks and forex with indicators, a Pine-style script language, strategy backtests, bar replay, alerts and an MCP server."
+   }
+  ]
  }
 ]
