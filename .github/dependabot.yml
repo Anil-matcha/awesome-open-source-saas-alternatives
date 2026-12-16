@@ -24,6 +24,12 @@ updates:
     groups:
       python:
         patterns: ["*"]
+    ignore:
+      # mcp 2.x removed APIs the test suite builds on (mcp.shared.memory's
+      # create_connected_server_and_client_session). Stay on 1.x until the
+      # migration is done on purpose.
+      - dependency-name: mcp
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: cargo
     directory: /clients

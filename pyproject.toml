@@ -52,7 +52,7 @@ dependencies = [
   "httpcore==1.0.9",
   "idna==3.20",
   "typing-extensions==4.16.0",
-  "websockets==15.0.1",
+  "websockets==17.4",
   # Dexter pointer lane: the dexter-server wire format is msgpack.
   "msgpack==1.2.4",
   "pillow==13.0.0",

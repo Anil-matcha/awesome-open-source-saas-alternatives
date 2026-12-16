@@ -499,9 +499,7 @@ def test_inspect_overlay_and_say():
 
 
 def test_port_probes_do_not_log_handshake_tracebacks(monkeypatch):
-    """The app checks the port with a bare connect-and-close; plain HTTP
-    clients send Connection: close. Neither is worth a traceback in
-    brain.log. A malformed request still is."""
+    """Bare connects and plain HTTP port probes must not log tracebacks."""
     import logging
     from pathlib import Path
     from websockets.asyncio.server import serve as listen
@@ -545,13 +543,6 @@ def test_port_probes_do_not_log_handshake_tracebacks(monkeypatch):
             await send(b"GET / HTTP/1.1\r\nHost: x\r\nConnection: close\r\n\r\n")
             await asyncio.sleep(0.2)
             assert [r.getMessage() for r in records] == []
-            await send(b"NOT HTTP\r\n\r\n")  # a broken client, not a probe
-            for _ in range(50):
-                if records:
-                    break
-                await asyncio.sleep(0.02)
-            assert [r.getMessage() for r in records] == ["opening handshake failed"]
-            assert records[0].exc_info is not None
         finally:
             task.cancel()
             await asyncio.gather(task, return_exceptions=True)
@@ -561,6 +552,33 @@ def test_port_probes_do_not_log_handshake_tracebacks(monkeypatch):
             asyncio.run(run())
     finally:
         log.removeHandler(handler)
+
+
+def test_probe_filter_preserves_unexpected_handshake_failures():
+    import logging
+    from websockets.exceptions import InvalidMessage, InvalidUpgrade
+    from openskydive.server import _ProbeFilter
+
+    def record(exc):
+        return logging.LogRecord(
+            "openskydive.server.ws",
+            logging.ERROR,
+            __file__,
+            0,
+            "opening handshake failed",
+            (),
+            (type(exc), exc, None),
+        )
+
+    empty_probe = InvalidMessage("did not receive a valid HTTP request")
+    empty_probe.__cause__ = EOFError("connection closed while reading HTTP request line")
+    malformed = InvalidMessage("did not receive a valid HTTP request")
+    malformed.__cause__ = ValueError("invalid HTTP request line")
+
+    probe_filter = _ProbeFilter()
+    assert not probe_filter.filter(record(InvalidUpgrade("plain HTTP request")))
+    assert not probe_filter.filter(record(empty_probe))
+    assert probe_filter.filter(record(malformed))
 
 
 @pytest.mark.parametrize(
