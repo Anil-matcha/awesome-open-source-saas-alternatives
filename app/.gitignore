@@ -1,5 +1,0 @@
-.build/
-build/
-.swiftpm/
-*.xcodeproj
-Package.resolved
