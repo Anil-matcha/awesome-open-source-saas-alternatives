@@ -4128,6 +4128,12 @@
     "repo": "Balance0014/reddit-lead-finder",
     "license": "MIT",
     "description": "Chrome extension that finds Reddit posts from people stuck on the problem your product solves and drafts a reply you post yourself, on your Workers AI account."
+   },
+   {
+    "name": "Octosift",
+    "repo": "Octosift/OctoSift",
+    "license": "AGPL-3.0",
+    "description": "Find Reddit posts asking for a product like yours and see why each one fits in a self-hosted inbox."
    }
   ]
  },
