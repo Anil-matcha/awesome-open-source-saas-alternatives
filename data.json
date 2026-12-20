@@ -4182,6 +4182,12 @@
     "repo": "alexandre-sarfati/supacrm",
     "license": "AGPL-3.0",
     "description": "Open-source CRM your AI assistant reads and writes over MCP: one row per person, what was said with them and your reminders."
+   },
+   {
+    "name": "Gravity",
+    "repo": "Noveum/gravity",
+    "license": "Apache-2.0",
+    "description": "Open-source CRM for founder-led sales across several products, with Gmail, Calendar and LinkedIn sync and an MCP server. Hosted or self-hosted."
    }
   ]
  },
