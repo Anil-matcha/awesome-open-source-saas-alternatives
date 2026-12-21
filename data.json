@@ -3704,7 +3704,7 @@
     "name": "HyperFrames",
     "repo": "heygen-com/hyperframes",
     "license": "Apache-2.0",
-    "description": "HTML-based motion graphics and video: titles, charts and animations written in HTML, CSS and GSAP, rendered to MP4 by a CLI, by hand or by an AI coding agent."
+    "description": "Open-source AI video editor: edit footage or make new videos by chatting with your AI agent; titles and motion graphics in HTML, CSS and GSAP, rendered to MP4."
    }
   ]
  },
