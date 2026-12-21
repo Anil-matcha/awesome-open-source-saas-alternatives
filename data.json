@@ -4820,5 +4820,19 @@
     "description": "Automated invoice payment reminder emails for Django, sent on a schedule via the Mailtrap Email API."
    }
   ]
+ },
+ {
+  "slug": "quantconnect",
+  "name": "QuantConnect",
+  "category": "Finance",
+  "description": "QuantConnect: paid SaaS product.",
+  "alternatives": [
+   {
+    "name": "QuantDinger",
+    "repo": "OpenByteInc/QuantDinger",
+    "license": "Apache-2.0",
+    "description": "Self-host a Python strategy workspace to run historical backtests and paper trades as an alternative to those QuantConnect cloud workflows."
+   }
+  ]
  }
 ]
