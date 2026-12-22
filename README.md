@@ -2124,7 +2124,7 @@ Adobe After Effects: paid Adobe Creative Cloud product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [EffectCraft](https://github.com/storytold/effectcraft) | EffectCraft: An open-source motion graphics and compositing tool written from scratch in Rust | Apache-2.0 | ★ 10k |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | HTML-based motion graphics and video: titles, charts and animations written in HTML, CSS and GSAP, rendered to MP4 by a CLI, by hand or by an AI coding agent. | Apache-2.0 | ★ 111k |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit footage or make new videos by chatting with your AI agent; titles and motion graphics in HTML, CSS and GSAP, rendered to MP4. | Apache-2.0 | ★ 111k |
 
 ### Adobe Premiere Pro
 
