@@ -1,14 +1,14 @@
 {
  "notion": {
-  "rank": 1305,
+  "rank": 1284,
   "domain": "notion.com"
  },
  "slack": {
-  "rank": 289,
+  "rank": 291,
   "domain": "slack.com"
  },
  "zoom": {
-  "rank": 58,
+  "rank": 60,
   "domain": "zoom.us"
  },
  "google-analytics": {
@@ -16,99 +16,99 @@
   "domain": "google.com"
  },
  "firebase": {
-  "rank": 89356,
+  "rank": 90352,
   "domain": "firebase.com"
  },
  "vercel": {
-  "rank": 2775,
+  "rank": 2716,
   "domain": "vercel.com"
  },
  "auth0": {
-  "rank": 731,
+  "rank": 718,
   "domain": "auth0.com"
  },
  "airtable": {
-  "rank": 2734,
+  "rank": 2675,
   "domain": "airtable.com"
  },
  "zapier": {
-  "rank": 2878,
+  "rank": 2842,
   "domain": "zapier.com"
  },
  "dropbox": {
-  "rank": 131,
+  "rank": 138,
   "domain": "dropbox.com"
  },
  "1password": {
-  "rank": 2068,
+  "rank": 2029,
   "domain": "1password.com"
  },
  "photoshop": {
-  "rank": 63,
+  "rank": 65,
   "domain": "adobe.com"
  },
  "figma": {
-  "rank": 866,
+  "rank": 860,
   "domain": "figma.com"
  },
  "premiere-pro": {
-  "rank": 63,
+  "rank": 65,
   "domain": "adobe.com"
  },
  "microsoft-office": {
-  "rank": 10,
+  "rank": 12,
   "domain": "microsoft.com"
  },
  "jira": {
-  "rank": 557,
+  "rank": 550,
   "domain": "atlassian.com"
  },
  "trello": {
-  "rank": 1910,
+  "rank": 1917,
   "domain": "trello.com"
  },
  "salesforce": {
-  "rank": 285,
+  "rank": 282,
   "domain": "salesforce.com"
  },
  "intercom": {
-  "rank": 1052,
+  "rank": 1038,
   "domain": "intercom.com"
  },
  "zendesk": {
-  "rank": 281,
+  "rank": 280,
   "domain": "zendesk.com"
  },
  "calendly": {
-  "rank": 424,
+  "rank": 434,
   "domain": "calendly.com"
  },
  "typeform": {
-  "rank": 1180,
+  "rank": 1181,
   "domain": "typeform.com"
  },
  "mailchimp": {
-  "rank": 798,
+  "rank": 801,
   "domain": "mailchimp.com"
  },
  "shopify": {
-  "rank": 144,
+  "rank": 145,
   "domain": "shopify.com"
  },
  "stripe-billing": {
-  "rank": 231,
+  "rank": 230,
   "domain": "stripe.com"
  },
  "datadog": {
-  "rank": 283,
+  "rank": 284,
   "domain": "datadoghq.com"
  },
  "evernote": {
-  "rank": 2691,
+  "rank": 2685,
   "domain": "evernote.com"
  },
  "chatgpt": {
-  "rank": 107,
+  "rank": 106,
   "domain": "chatgpt.com"
  },
  "github-copilot": {
@@ -116,83 +116,83 @@
   "domain": "github.com"
  },
  "midjourney": {
-  "rank": 4510,
+  "rank": 4524,
   "domain": "midjourney.com"
  },
  "loom": {
-  "rank": 2796,
+  "rank": 2790,
   "domain": "loom.com"
  },
  "miro": {
-  "rank": 2508,
+  "rank": 2442,
   "domain": "miro.com"
  },
  "lucidchart": {
-  "rank": 16241,
+  "rank": 15917,
   "domain": "lucid.co"
  },
  "postman": {
-  "rank": 3276,
+  "rank": 3287,
   "domain": "postman.com"
  },
  "terraform": {
-  "rank": 4457,
+  "rank": 4498,
   "domain": "hashicorp.com"
  },
  "medium": {
-  "rank": 210,
+  "rank": 209,
   "domain": "medium.com"
  },
  "retool": {
-  "rank": 32589,
+  "rank": 32439,
   "domain": "retool.com"
  },
  "tableau": {
-  "rank": 3221,
+  "rank": 3265,
   "domain": "tableau.com"
  },
  "algolia": {
-  "rank": 16803,
+  "rank": 16764,
   "domain": "algolia.com"
  },
  "launchdarkly": {
-  "rank": 325,
+  "rank": 340,
   "domain": "launchdarkly.com"
  },
  "docusign": {
-  "rank": 3097,
+  "rank": 3131,
   "domain": "docusign.com"
  },
  "insomnia": {
-  "rank": 56198,
+  "rank": 57702,
   "domain": "insomnia.rest"
  },
  "heroku": {
-  "rank": 6995,
+  "rank": 7078,
   "domain": "heroku.com"
  },
  "netlify": {
-  "rank": 3532,
+  "rank": 3549,
   "domain": "netlify.com"
  },
  "linear": {
-  "rank": 7504,
+  "rank": 7424,
   "domain": "linear.app"
  },
  "pinecone": {
-  "rank": 36037,
+  "rank": 35833,
   "domain": "pinecone.io"
  },
  "asana": {
-  "rank": 2249,
+  "rank": 2151,
   "domain": "asana.com"
  },
  "semrush": {
-  "rank": 2155,
+  "rank": 2160,
   "domain": "semrush.com"
  },
  "ahrefs": {
-  "rank": 2166,
+  "rank": 2108,
   "domain": "ahrefs.com"
  },
  "builtwith": {
@@ -200,123 +200,123 @@
   "domain": null
  },
  "splunk": {
-  "rank": 6069,
+  "rank": 5858,
   "domain": "splunk.com"
  },
  "elastic-cloud": {
-  "rank": 1547,
+  "rank": 1523,
   "domain": "elastic.co"
  },
  "confluence": {
-  "rank": 557,
+  "rank": 550,
   "domain": "atlassian.com"
  },
  "aws-cognito": {
-  "rank": 29,
+  "rank": 28,
   "domain": "amazon.com"
  },
  "pubnub": {
-  "rank": 5279,
+  "rank": 5396,
   "domain": "pubnub.com"
  },
  "pusher": {
-  "rank": 1805,
+  "rank": 1804,
   "domain": "pusher.com"
  },
  "ably": {
-  "rank": 58557,
+  "rank": 57922,
   "domain": "ably.com"
  },
  "clerk": {
-  "rank": 1233,
+  "rank": 934,
   "domain": "clerk.com"
  },
  "workos": {
-  "rank": 15693,
+  "rank": 15478,
   "domain": "workos.com"
  },
  "stytch": {
-  "rank": 12958,
+  "rank": 12772,
   "domain": "stytch.com"
  },
  "webflow": {
-  "rank": 2699,
+  "rank": 2646,
   "domain": "webflow.com"
  },
  "framer": {
-  "rank": 4958,
+  "rank": 4967,
   "domain": "framer.com"
  },
  "twilio": {
-  "rank": 1078,
+  "rank": 1066,
   "domain": "twilio.com"
  },
  "mixpanel": {
-  "rank": 846,
+  "rank": 856,
   "domain": "mixpanel.com"
  },
  "superwhisper": {
-  "rank": 99546,
+  "rank": 97796,
   "domain": "superwhisper.com"
  },
  "wispr-flow": {
-  "rank": 11124,
+  "rank": 11025,
   "domain": "wisprflow.ai"
  },
  "vapi": {
-  "rank": 60703,
+  "rank": 58901,
   "domain": "vapi.ai"
  },
  "retell-ai": {
-  "rank": 69634,
+  "rank": 68022,
   "domain": "retellai.com"
  },
  "opus-clip": {
-  "rank": 21611,
+  "rank": 21842,
   "domain": "opus.pro"
  },
  "resend": {
-  "rank": 10644,
+  "rank": 10337,
   "domain": "resend.com"
  },
  "sendgrid": {
-  "rank": 6911,
+  "rank": 7142,
   "domain": "sendgrid.com"
  },
  "kommo": {
-  "rank": 18545,
+  "rank": 18624,
   "domain": "kommo.com"
  },
  "shodan": {
-  "rank": 2307,
+  "rank": 2219,
   "domain": "shodan.io"
  },
  "censys": {
-  "rank": 32730,
+  "rank": 33961,
   "domain": "censys.io"
  },
  "surveymonkey": {
-  "rank": 713,
+  "rank": 715,
   "domain": "surveymonkey.com"
  },
  "quickbooks": {
-  "rank": 99,
+  "rank": 101,
   "domain": "intuit.com"
  },
  "xero": {
-  "rank": 3376,
+  "rank": 3394,
   "domain": "xero.com"
  },
  "qualtrics": {
-  "rank": 917,
+  "rank": 923,
   "domain": "qualtrics.com"
  },
  "drift": {
-  "rank": 8282,
+  "rank": 8517,
   "domain": "drift.com"
  },
  "crisp": {
-  "rank": 6833,
+  "rank": 6818,
   "domain": "crisp.chat"
  },
  "google-meet": {
@@ -324,43 +324,43 @@
   "domain": "google.com"
  },
  "microsoft-teams": {
-  "rank": 10,
+  "rank": 12,
   "domain": "microsoft.com"
  },
  "splitwise": {
-  "rank": 45710,
+  "rank": 45793,
   "domain": "splitwise.com"
  },
  "ynab": {
-  "rank": 25699,
+  "rank": 25727,
   "domain": "ynab.com"
  },
  "cluely": {
-  "rank": 59166,
+  "rank": 59627,
   "domain": "cluely.com"
  },
  "otter-ai": {
-  "rank": 6606,
+  "rank": 6667,
   "domain": "otter.ai"
  },
  "granola": {
-  "rank": 3366,
+  "rank": 3376,
   "domain": "granola.ai"
  },
  "final-round-ai": {
-  "rank": 167437,
+  "rank": 168069,
   "domain": "finalroundai.com"
  },
  "fireflies-ai": {
-  "rank": 16886,
+  "rank": 16891,
   "domain": "fireflies.ai"
  },
  "cypress-cloud": {
-  "rank": 38214,
+  "rank": 38553,
   "domain": "cypress.io"
  },
  "discord": {
-  "rank": 183,
+  "rank": 185,
   "domain": "discord.com"
  },
  "braze": {
@@ -368,311 +368,311 @@
   "domain": "braze.com"
  },
  "onesignal": {
-  "rank": 1039,
+  "rank": 1050,
   "domain": "onesignal.com"
  },
  "customer-io": {
-  "rank": 2461,
+  "rank": 2504,
   "domain": "customer.io"
  },
  "appcues": {
-  "rank": 13673,
+  "rank": 13468,
   "domain": "appcues.com"
  },
  "pendo": {
-  "rank": 904,
+  "rank": 916,
   "domain": "pendo.io"
  },
  "openart": {
-  "rank": 10870,
+  "rank": 8978,
   "domain": "openart.ai"
  },
  "freepik": {
-  "rank": 1158,
+  "rank": 1165,
   "domain": "freepik.com"
  },
  "buffer": {
-  "rank": 4259,
+  "rank": 4279,
   "domain": "buffer.com"
  },
  "sendible": {
-  "rank": 86808,
+  "rank": 89517,
   "domain": "sendible.com"
  },
  "socialpilot": {
-  "rank": 40900,
+  "rank": 41173,
   "domain": "socialpilot.co"
  },
  "cleanshot-x": {
-  "rank": 160808,
+  "rank": 160239,
   "domain": "cleanshot.com"
  },
  "userflow": {
-  "rank": 21865,
+  "rank": 21992,
   "domain": "userflow.com"
  },
  "ngrok": {
-  "rank": 7685,
+  "rank": 7657,
   "domain": "ngrok.com"
  },
  "notebooklm": {
-  "rank": 25657,
+  "rank": 25888,
   "domain": "notebooklm.google"
  },
  "clickup": {
-  "rank": 2844,
+  "rank": 2885,
   "domain": "clickup.com"
  },
  "monday-com": {
-  "rank": 3168,
+  "rank": 3196,
   "domain": "monday.com"
  },
  "thinkific": {
-  "rank": 5815,
+  "rank": 5854,
   "domain": "thinkific.com"
  },
  "teachable": {
-  "rank": 7610,
+  "rank": 7416,
   "domain": "teachable.com"
  },
  "genspark": {
-  "rank": 17864,
+  "rank": 17781,
   "domain": "genspark.ai"
  },
  "apollo-graphos": {
-  "rank": 49741,
+  "rank": 50354,
   "domain": "apollographql.com"
  },
  "podia": {
-  "rank": 29467,
+  "rank": 29317,
   "domain": "podia.com"
  },
  "manus": {
-  "rank": 6244,
+  "rank": 6221,
   "domain": "manus.im"
  },
  "screaming-frog": {
-  "rank": 17312,
+  "rank": 17365,
   "domain": "screamingfrog.co.uk"
  },
  "mailgun": {
-  "rank": 20903,
+  "rank": 21120,
   "domain": "mailgun.com"
  },
  "composio": {
-  "rank": 28836,
+  "rank": 28408,
   "domain": "composio.dev"
  },
  "nango": {
-  "rank": 304919,
+  "rank": 293710,
   "domain": "nango.dev"
  },
  "merge": {
-  "rank": 110820,
+  "rank": 86826,
   "domain": "merge.dev"
  },
  "sentry": {
-  "rank": 108,
+  "rank": 109,
   "domain": "sentry.io"
  },
  "pingdom": {
-  "rank": 8909,
+  "rank": 9064,
   "domain": "pingdom.com"
  },
  "carta": {
-  "rank": 39868,
+  "rank": 41063,
   "domain": "carta.com"
  },
  "disqus": {
-  "rank": 936,
+  "rank": 939,
   "domain": "disqus.com"
  },
  "linktree": {
-  "rank": 274,
+  "rank": 275,
   "domain": "linktr.ee"
  },
  "weavy": {
-  "rank": 53081,
+  "rank": 53614,
   "domain": "weavy.ai"
  },
  "krea": {
-  "rank": 23540,
+  "rank": 23311,
   "domain": "krea.ai"
  },
  "florafauna-ai": {
-  "rank": 1183943,
+  "rank": 1175357,
   "domain": "florafauna.ai"
  },
  "claude-cowork": {
-  "rank": 388,
+  "rank": 350,
   "domain": "claude.ai"
  },
  "chatgpt-agent": {
-  "rank": 123,
+  "rank": 124,
   "domain": "openai.com"
  },
  "grok-bot": {
-  "rank": 1855,
+  "rank": 1819,
   "domain": "grok.com"
  },
  "vidyo-ai": {
-  "rank": 285307,
+  "rank": 281133,
   "domain": "vidyo.ai"
  },
  "klap": {
-  "rank": 168668,
+  "rank": 167748,
   "domain": "klap.app"
  },
  "submagic": {
-  "rank": 124138,
+  "rank": 121376,
   "domain": "submagic.co"
  },
  "arcade-dev": {
-  "rank": 188385,
+  "rank": 186464,
   "domain": "arcade.dev"
  },
  "lovart": {
-  "rank": 23926,
+  "rank": 24138,
   "domain": "lovart.ai"
  },
  "galileo-ai": {
-  "rank": 225498,
+  "rank": 226651,
   "domain": "usegalileo.ai"
  },
  "magic-patterns": {
-  "rank": 260143,
+  "rank": 252727,
   "domain": "magicpatterns.com"
  },
  "arcads": {
-  "rank": 168674,
+  "rank": 165416,
   "domain": "arcads.ai"
  },
  "makeugc": {
-  "rank": 1177475,
+  "rank": 1125303,
   "domain": "makeugc.ai"
  },
  "character-ai": {
-  "rank": 924,
+  "rank": 925,
   "domain": "character.ai"
  },
  "replika": {
-  "rank": 70644,
+  "rank": 65630,
   "domain": "replika.com"
  },
  "hootsuite": {
-  "rank": 3515,
+  "rank": 3596,
   "domain": "hootsuite.com"
  },
  "claude-tag": {
-  "rank": 388,
+  "rank": 350,
   "domain": "claude.ai"
  },
  "teal": {
-  "rank": 47242,
+  "rank": 48307,
   "domain": "tealhq.com"
  },
  "kickresume": {
-  "rank": 76506,
+  "rank": 75555,
   "domain": "kickresume.com"
  },
  "elevenlabs": {
-  "rank": 3025,
+  "rank": 3047,
   "domain": "elevenlabs.io"
  },
  "murf-ai": {
-  "rank": 32559,
+  "rank": 32256,
   "domain": "murf.ai"
  },
  "watermarkremover-io": {
-  "rank": 53289,
+  "rank": 53590,
   "domain": "watermarkremover.io"
  },
  "hitpaw": {
-  "rank": 79638,
+  "rank": 78793,
   "domain": "hitpaw.com"
  },
  "looka": {
-  "rank": 30000,
+  "rank": 29965,
   "domain": "looka.com"
  },
  "brandmark": {
-  "rank": 104349,
+  "rank": 103246,
   "domain": "brandmark.io"
  },
  "photoroom": {
-  "rank": 8374,
+  "rank": 8319,
   "domain": "photoroom.com"
  },
  "remini": {
-  "rank": 41845,
+  "rank": 42116,
   "domain": "remini.ai"
  },
  "facetune": {
-  "rank": 72930,
+  "rank": 73180,
   "domain": "facetuneapp.com"
  },
  "lensa-ai": {
-  "rank": 1920019,
+  "rank": 1950104,
   "domain": "lensa-ai.com"
  },
  "prisma": {
-  "rank": 173090,
+  "rank": 174616,
   "domain": "prisma-ai.com"
  },
  "flair-ai": {
-  "rank": 235042,
+  "rank": 236496,
   "domain": "flair.ai"
  },
  "booth-ai": {
-  "rank": 552180,
+  "rank": 543191,
   "domain": "booth.ai"
  },
  "pebblely": {
-  "rank": 242429,
+  "rank": 238907,
   "domain": "pebblely.com"
  },
  "surfer-seo": {
-  "rank": 25339,
+  "rank": 25560,
   "domain": "surferseo.com"
  },
  "botika": {
-  "rank": 1240532,
+  "rank": 1232772,
   "domain": "botika.io"
  },
  "lalaland": {
-  "rank": 1314513,
+  "rank": 1325406,
   "domain": "lalaland.ai"
  },
  "youcam-hair": {
-  "rank": 26957,
+  "rank": 26599,
   "domain": "perfectcorp.com"
  },
  "youcam-makeup": {
-  "rank": 26957,
+  "rank": 26599,
   "domain": "perfectcorp.com"
  },
  "modiface": {
-  "rank": 225067,
+  "rank": 224949,
   "domain": "modiface.com"
  },
  "roomgpt": {
-  "rank": 352246,
+  "rank": 345888,
   "domain": "roomgpt.io"
  },
  "reimagine-home": {
-  "rank": 299668,
+  "rank": 291188,
   "domain": "reimaginehome.ai"
  },
  "lavender": {
-  "rank": 224251,
+  "rank": 223988,
   "domain": "lavender.ai"
  },
  "reply-io": {
-  "rank": 107521,
+  "rank": 106216,
   "domain": "reply.io"
  },
  "promptbase": {
-  "rank": 95102,
+  "rank": 95603,
   "domain": "promptbase.com"
  },
  "promptperfect": {
@@ -680,7 +680,7 @@
   "domain": null
  },
  "ink-hunter": {
-  "rank": 2309902,
+  "rank": 2271777,
   "domain": "inkhunter.tattoo"
  },
  "tattoosmart": {
@@ -688,31 +688,31 @@
   "domain": null
  },
  "faceapp": {
-  "rank": 183313,
+  "rank": 182933,
   "domain": "faceapp.com"
  },
  "shipfast": {
-  "rank": 678714,
+  "rank": 666077,
   "domain": "shipfa.st"
  },
  "adobe-illustrator": {
-  "rank": 63,
+  "rank": 65,
   "domain": "adobe.com"
  },
  "adobe-lightroom": {
-  "rank": 63,
+  "rank": 65,
   "domain": "adobe.com"
  },
  "adobe-after-effects": {
-  "rank": 63,
+  "rank": 65,
   "domain": "adobe.com"
  },
  "adobe-indesign": {
-  "rank": 63,
+  "rank": 65,
   "domain": "adobe.com"
  },
  "adobe-acrobat": {
-  "rank": 63,
+  "rank": 65,
   "domain": "adobe.com"
  },
  "awesome-screenshot": {
@@ -720,7 +720,7 @@
   "domain": null
  },
  "raycast": {
-  "rank": 16797,
+  "rank": 16773,
   "domain": "raycast.com"
  },
  "okta": {
@@ -844,6 +844,166 @@
   "domain": null
  },
  "ayrshare": {
+  "rank": null,
+  "domain": null
+ },
+ "langsmith": {
+  "rank": null,
+  "domain": null
+ },
+ "drata": {
+  "rank": null,
+  "domain": null
+ },
+ "vanta": {
+  "rank": null,
+  "domain": null
+ },
+ "insidetracker": {
+  "rank": null,
+  "domain": null
+ },
+ "lexware-office": {
+  "rank": null,
+  "domain": null
+ },
+ "meta-muse": {
+  "rank": null,
+  "domain": null
+ },
+ "originality-ai": {
+  "rank": null,
+  "domain": null
+ },
+ "harvest": {
+  "rank": null,
+  "domain": null
+ },
+ "gohighlevel": {
+  "rank": null,
+  "domain": null
+ },
+ "statuspage": {
+  "rank": null,
+  "domain": null
+ },
+ "podwise": {
+  "rank": null,
+  "domain": null
+ },
+ "mem0": {
+  "rank": null,
+  "domain": null
+ },
+ "vidiq": {
+  "rank": null,
+  "domain": null
+ },
+ "autocad": {
+  "rank": null,
+  "domain": null
+ },
+ "iframely": {
+  "rank": null,
+  "domain": null
+ },
+ "mintlify": {
+  "rank": null,
+  "domain": null
+ },
+ "gitbook": {
+  "rank": null,
+  "domain": null
+ },
+ "trainingpeaks-intervals-icu-runna-runalyze": {
+  "rank": null,
+  "domain": null
+ },
+ "profound": {
+  "rank": null,
+  "domain": null
+ },
+ "oracle-primavera-p6": {
+  "rank": null,
+  "domain": null
+ },
+ "bluebeam-revu": {
+  "rank": null,
+  "domain": null
+ },
+ "gravity": {
+  "rank": null,
+  "domain": null
+ },
+ "grammarly": {
+  "rank": null,
+  "domain": null
+ },
+ "chess-com": {
+  "rank": null,
+  "domain": null
+ },
+ "lindy": {
+  "rank": null,
+  "domain": null
+ },
+ "readwise-reader": {
+  "rank": null,
+  "domain": null
+ },
+ "honeybook": {
+  "rank": null,
+  "domain": null
+ },
+ "flat-io": {
+  "rank": null,
+  "domain": null
+ },
+ "square-point-of-sale": {
+  "rank": null,
+  "domain": null
+ },
+ "capcut": {
+  "rank": null,
+  "domain": null
+ },
+ "snyk": {
+  "rank": null,
+  "domain": null
+ },
+ "novelcrafter": {
+  "rank": null,
+  "domain": null
+ },
+ "toggl-track": {
+  "rank": null,
+  "domain": null
+ },
+ "freshbooks": {
+  "rank": null,
+  "domain": null
+ },
+ "easydmarc": {
+  "rank": null,
+  "domain": null
+ },
+ "detectify": {
+  "rank": null,
+  "domain": null
+ },
+ "wetransfer": {
+  "rank": null,
+  "domain": null
+ },
+ "jotform": {
+  "rank": null,
+  "domain": null
+ },
+ "viral-loops": {
+  "rank": null,
+  "domain": null
+ },
+ "chaser": {
   "rank": null,
   "domain": null
  }
