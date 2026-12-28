@@ -296,6 +296,12 @@
     "repo": "glincker/levelrail",
     "license": "Apache-2.0",
     "description": "Self-hosted deploy platform. Deploy from Git, Docker, Compose or static sites, with databases, backups, automatic SSL, preview links, CLI and MCP for AI agents."
+   },
+   {
+    "name": "Shipkeep",
+    "repo": "shipkeepdev/shipkeep",
+    "license": "Apache-2.0",
+    "description": "Deploy from GitHub to your own servers with automatic HTTPS and database backups."
    }
   ]
  },
