@@ -4024,6 +4024,12 @@
     "repo": "SKOHscripts/Kairos",
     "license": "MIT",
     "description": "Offline to-do list that ranks tasks by priority and schedules them around your meetings. No account, runs on Android, desktop and web."
+   },
+   {
+    "name": "Pin",
+    "repo": "Sonnik73/Pin",
+    "license": "GPL-3.0",
+    "description": "Offline planner for Android and Windows with recurring tasks, reminders, habit tracking, a focus timer, and Markdown export."
    }
   ]
  },
