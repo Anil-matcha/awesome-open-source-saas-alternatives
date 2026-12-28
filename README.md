@@ -52,7 +52,7 @@ All-in-one workspace for notes, docs and wikis.
 | [Koru](https://github.com/koruworks/mono) | Local-first, open-source workspace for notes, docs and files, built in Rust. Imports from Notion, Evernote, OneNote and Google Docs. | MPL-2.0 | ★ 91 |
 | [BookmarkForge](https://github.com/bookmarkforge/bookmarkforge-core) | Local-first AI knowledge vault with encrypted bookmarks and notes, offline access, smart search and a knowledge graph. | MIT |  |
 | [Leafdesk](https://github.com/esmworks/leafdesk) | Self-hosted workspace of pages and databases with realtime collaboration and a built-in MCP server for AI assistants. | AGPL-3.0 | ★ 11 |
-| [Knovum](https://github.com/madebyzan/knovum) | Local-first AI workspace replacing Notion pages and Notion AI with on-device notes, transcription and cited answers. MIT, macOS and Windows, no account. | MIT | ★ 244 |
+| [Knovum](https://github.com/madebyzan/knovum) | Local-first AI workspace replacing Notion pages and Notion AI with on-device notes, transcription and cited answers. MIT, macOS and Windows, no account. | MIT | ★ 245 |
 
 ### Airtable
 
@@ -93,7 +93,7 @@ Note taking.
 |---|---|---|---|
 | [Joplin](https://github.com/laurent22/joplin) | Note-taking app with end-to-end encrypted sync. | AGPL-3.0 | ★ 58k |
 | [notesnook](https://github.com/streetwriters/notesnook) | A fully open source & end-to-end encrypted note taking alternative to Evernote. | GPL-3.0 | ★ 15k |
-| [Knovum](https://github.com/madebyzan/knovum) | Open source desktop notes and research library where capture, transcription and OCR run on your machine and answers cite the page or timestamp. | MIT | ★ 244 |
+| [Knovum](https://github.com/madebyzan/knovum) | Open source desktop notes and research library where capture, transcription and OCR run on your machine and answers cite the page or timestamp. | MIT | ★ 245 |
 
 ### DocuSign
 
@@ -138,7 +138,7 @@ Adobe Acrobat: paid Adobe Creative Cloud product.
 |---|---|---|---|
 | [PdfCraft](https://github.com/storytold/pdfcraft) | PdfCraft: An open-source PDF reader and editor written from scratch in Rust | Apache-2.0 | ★ 25k |
 | [Nyxiontech PDF Tools](https://github.com/jurecki007/nyxiontech-tools) | 25 PDF and image tools that run in the browser. Merge, split, compress, OCR, redact, sign and convert, with no upload and no account. | AGPL-3.0 | ★ 0 |
-| [Paperwing](https://github.com/rohanvijaykumar/paperwing) | Desktop PDF editor for Windows and macOS: edit text and images, sign, fill forms, OCR, redact, compress, merge and convert. Runs offline, no account. | AGPL-3.0 | ★ 49 |
+| [Paperwing](https://github.com/rohanvijaykumar/paperwing) | Desktop PDF editor for Windows and macOS: edit text and images, sign, fill forms, OCR, redact, compress, merge and convert. Runs offline, no account. | AGPL-3.0 | ★ 50 |
 | [Vynoriq PDF Tools](https://github.com/vynoriq/free-tools) | 25 PDF tools that run in the browser: merge, split, compress, sign, crop, repair, watermark and convert. No upload, no account, no watermark. | MIT | ★ 1 |
 | [Fileshaper](https://github.com/hollowbit-dev/fileshaper) | Offline desktop toolbox to merge, split, organize, compress, fill and sign PDFs. Also converts images, video and audio. | GPL-3.0 | ★ 3 |
 
@@ -181,7 +181,7 @@ Family organizer with shared calendars, lists and meal planning.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [OpenFamily](https://github.com/NexaFlowFrance/OpenFamily) | Self-hosted family organizer with shared calendars, chores, shopping lists, meal planning, pantry and budgeting. | AGPL-3.0 | ★ 276 |
+| [OpenFamily](https://github.com/NexaFlowFrance/OpenFamily) | Self-hosted family organizer with shared calendars, chores, shopping lists, meal planning, pantry and budgeting. | AGPL-3.0 | ★ 277 |
 
 ### Grammarly
 
@@ -295,7 +295,7 @@ Gmail: freemium email service.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [Aster Mail](https://github.com/Aster-Privacy/Aster-Mail) | Open-source clients for a free end-to-end encrypted email service, with post-quantum protection between Aster users and OpenPGP for outside mail. | AGPL-3.0 | ★ 158 |
+| [Aster Mail](https://github.com/Aster-Privacy/Aster-Mail) | Open-source clients for a free end-to-end encrypted email service, with post-quantum protection between Aster users and OpenPGP for outside mail. | AGPL-3.0 | ★ 159 |
 
 ### Google Meet
 
@@ -323,7 +323,7 @@ Collaborative interface design.
 |---|---|---|---|
 | [Penpot](https://github.com/penpot/penpot) | Design and prototyping platform for design and code teams. | MPL-2.0 | ★ 64k |
 | [Evora](https://github.com/ShishirShastry/evora) | Desktop design tool for Windows, macOS and Linux: works offline, free real-time teamwork, opens Figma .fig files, and AI agents can design in it via MCP. | MIT | ★ 4 |
-| [Feega](https://github.com/andreabuttarelli/feega) | Click an element in your running app, edit it like in Figma, and the change is written to your source code. | Apache-2.0 | ★ 234 |
+| [Feega](https://github.com/andreabuttarelli/feega) | Click an element in your running app, edit it like in Figma, and the change is written to your source code. | Apache-2.0 | ★ 239 |
 | [OpenPencil](https://github.com/open-pencil/open-pencil) | Design editor that opens and saves Figma .fig files, with an AI assistant, MCP server, CLI, real-time collaboration and code export. Desktop and web. | MIT | ★ 12k |
 
 ### Adobe Photoshop
@@ -332,7 +332,7 @@ Raster image editing.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [PhotoCraft](https://github.com/storytold/photocraft) | PhotoCraft: An open-source, photo editor written from scratch in Rust | Apache-2.0 | ★ 86k |
+| [PhotoCraft](https://github.com/storytold/photocraft) | PhotoCraft: An open-source, photo editor written from scratch in Rust | Apache-2.0 | ★ 87k |
 | [Krita](https://github.com/KDE/krita) | Digital painting and illustration. For photo editing, see GIMP. | GPL-3.0 | ★ 11k |
 | [GIMP](https://www.gimp.org) | Long-standing free image editor. | GPL-3.0 |  |
 | [PeerBrush](https://github.com/Deftr0y/PeerBrush) | GPLv3 desktop painting and layered image editor with supported RGB PSD editing and optional local MCP collaboration. | GPL-3.0 | ★ 14 |
@@ -559,7 +559,7 @@ Fivetran: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [Filament](https://github.com/galaxy-io/filament) | Self-hosted data replication from SaaS APIs and databases to warehouses, with full, incremental and CDC syncs. Open source alternative to Fivetran. | Apache-2.0 | ★ 385 |
+| [Filament](https://github.com/galaxy-io/filament) | Self-hosted data replication from SaaS APIs and databases to warehouses, with full, incremental and CDC syncs. Open source alternative to Fivetran. | Apache-2.0 | ★ 386 |
 
 ### Hotjar
 
@@ -589,7 +589,7 @@ No-code workflow automation.
 | [Huginn](https://github.com/huginn/huginn) | Build agents that monitor and act on your behalf. | MIT | ★ 51k |
 | [n8n](https://github.com/n8n-io/n8n) | Workflow automation with a visual editor. Fair-code, not OSI open source. | Sustainable Use (fair-code) | ★ 216k |
 | [bytechef](https://github.com/bytechefhq/bytechef) | Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapier. | NOASSERTION | ★ 1.1k |
-| [TulipFarm](https://github.com/TulipFarm/tulipfarm) | AI agents and approval-gated workflows that run business operations on shared tables, files and 351 MCP-connected apps. Self-hostable. | MIT | ★ 28 |
+| [TulipFarm](https://github.com/TulipFarm/tulipfarm) | AI agents and approval-gated workflows that run business operations on shared tables, files and 351 MCP-connected apps. Self-hostable. | MIT | ★ 29 |
 | [EXTREMELY Autonomous Agents](https://github.com/maxkxd/extremely-autonomous-agents) | EXTREMELY autonomous AI agents to 100x output. A free, open-source AI agency that runs on your own computer, an alternative to Zapier. | AGPL-3.0 | ★ 7 |
 
 ### Composio
@@ -638,7 +638,7 @@ Cloud file storage and sync.
 |---|---|---|---|
 | [Nextcloud](https://github.com/nextcloud/server) | Self-hosted file sync, sharing and collaboration platform. | AGPL-3.0 | ★ 38k |
 | [Syncthing](https://github.com/syncthing/syncthing) | Peer-to-peer file sync. No cloud storage or share links. | MPL-2.0 | ★ 92k |
-| [filex](https://github.com/BRF-Tech/filex) | Self-hosted file manager with desktop folder sync, share links, OIDC/LDAP login and S3/WebDAV/SFTP access, in one Go binary. | MIT | ★ 244 |
+| [filex](https://github.com/BRF-Tech/filex) | Self-hosted file manager with desktop folder sync, share links, OIDC/LDAP login and S3/WebDAV/SFTP access, in one Go binary. | MIT | ★ 245 |
 
 ### WeTransfer
 
@@ -710,7 +710,7 @@ All-in-one CRM and marketing platform for agencies.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [madOS](https://github.com/hachly/mados) | White-label CRM, inbox, workflows, bookings and sites for agencies, with a sub-account per client. Hosted madOS Cloud or self-host with Docker. | AGPL-3.0 | ★ 17 |
+| [madOS](https://github.com/hachly/mados) | White-label CRM, inbox, workflows, bookings and sites for agencies, with a sub-account per client. Hosted madOS Cloud or self-host with Docker. | AGPL-3.0 | ★ 19 |
 
 ### HoneyBook
 
@@ -767,7 +767,7 @@ Linear: paid SaaS product.
 |---|---|---|---|
 | [Huly](https://github.com/hcengineering/platform) | Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion) | EPL-2.0 | ★ 28k |
 | [ItsAPlan](https://github.com/croffasia/itsaplan) | Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship pro | AGPL-3.0 | ★ 3.5k |
-| [Orbit](https://github.com/Noveum/orbit) | Open-source, realtime, keyboard-first issue tracker with sprints, projects, docs, GitHub linking and an MCP server. Self-host it or use the free hosted app. | Apache-2.0 | ★ 92 |
+| [Orbit](https://github.com/Noveum/orbit) | Open-source, realtime, keyboard-first issue tracker with sprints, projects, docs, GitHub linking and an MCP server. Self-host it or use the free hosted app. | Apache-2.0 | ★ 93 |
 
 ### ClickUp
 
@@ -836,6 +836,7 @@ Ahrefs: paid SaaS product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [open-seo](https://github.com/every-app/open-seo) | Open source alternative to Semrush and Ahrefs | MIT | ★ 32k |
+| [Quasarank Lite](https://github.com/quasarank/quasarank) | Open-source (MIT) local-first SEO CLI with a native MCP server connecting AI coding agents to technical search diagnostics. | MIT | ★ 1 |
 
 ### Semrush
 
@@ -877,7 +878,7 @@ Buffer: paid SaaS product.
 | [Yeet](https://github.com/shivam-taneja/yeet) | Free browser extension that auto cross-posts between X and Threads in both directions, with images. Runs locally, no API keys. | MIT | ★ 0 |
 | [Zilfu](https://github.com/zilfu/app) | Open-source social media scheduler for 8 networks with a calendar, analytics, inbox, approvals, REST API, CLI and MCP server. Self-host it for free. | AGPL-3.0 | ★ 4 |
 | [x-mcp](https://github.com/CancelYourSaas/x-mcp) | Run your X (Twitter) account from your agent: find top posts and reply chances, draft, schedule and post with your approval. No paid X API. | MIT | ★ 0 |
-| [Hermoso](https://github.com/hermoso-ai/hermoso) | Open-source AI marketing platform: schedule posts to social channels, plus AI ads, email and campaigns on 16 ad platforms. Self-host with Docker. | Apache-2.0 | ★ 40 |
+| [Hermoso](https://github.com/hermoso-ai/hermoso) | Open-source AI marketing platform: schedule posts to social channels, plus AI ads, email and campaigns on 16 ad platforms. Self-host with Docker. | Apache-2.0 | ★ 41 |
 
 ### SendGrid
 
@@ -981,7 +982,7 @@ AppTweak: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [AsoBeast](https://github.com/AsoBeast/asobeast) | Open-source ASO tool for the App Store and Google Play: daily keyword rank tracking, competitor alerts, reviews and an impact-ranked to-do list. | AGPL-3.0 | ★ 290 |
+| [AsoBeast](https://github.com/AsoBeast/asobeast) | Open-source ASO tool for the App Store and Google Play: daily keyword rank tracking, competitor alerts, reviews and an impact-ranked to-do list. | AGPL-3.0 | ★ 291 |
 
 ### Ayrshare
 
@@ -989,7 +990,7 @@ Social media publishing and analytics API.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [Social SDK](https://github.com/opencoredev/social-sdk) | Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends. | MIT | ★ 896 |
+| [Social SDK](https://github.com/opencoredev/social-sdk) | Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends. | MIT | ★ 897 |
 
 ### BuiltWith
 
@@ -1029,7 +1030,7 @@ Sensor Tower: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [AsoBeast](https://github.com/AsoBeast/asobeast) | Open-source ASO tool for App Store and Google Play keyword ranks, competitors and reviews. Covers the ASO side, not download or revenue estimates. | AGPL-3.0 | ★ 290 |
+| [AsoBeast](https://github.com/AsoBeast/asobeast) | Open-source ASO tool for App Store and Google Play keyword ranks, competitors and reviews. Covers the ASO side, not download or revenue estimates. | AGPL-3.0 | ★ 291 |
 
 ### Uniqode
 
@@ -1096,7 +1097,7 @@ Claude Cowork: paid SaaS product.
 |---|---|---|---|
 | [open-dots](https://github.com/Anil-matcha/open-dots) | Open-source, self-hosted AI agent workspace and alternative to OpenAI Dots, Meta Muse, Grok Bot, Instinct, Manus Cue, Claude Cowork, and ChatGPT agent. MIT-lice | Apache-2.0 | ★ 7.4k |
 | [yylo](https://github.com/yylo-dev/yylo) | Self-hosted orchestration layer for AI coding agents: Kanban, task state, and merge orchestration for Claude Code, Codex, and other CLI agents. | MIT | ★ 69 |
-| [Verre](https://github.com/EveningStudy/verre) | Lightweight (~14 MB) native Rust desktop and web UI for Claude Code, Codex, and 20+ ACP coding CLIs with zero prompt injection and Tailscale remote. | MIT | ★ 238 |
+| [Verre](https://github.com/EveningStudy/verre) | Lightweight (~14 MB) native Rust desktop and web UI for Claude Code, Codex, and 20+ ACP coding CLIs with zero prompt injection and Tailscale remote. | MIT | ★ 239 |
 | [Olivares AI](https://github.com/olivaresai/olivares) | Self-hosted Linux AI server for builders, teams, or orgs: run Claude Code, Antigravity, Codex, ACP agents, and local models in OS-confined browser sessions. | AGPL-3.0 | ★ 26 |
 
 ### Character.AI
@@ -1114,7 +1115,7 @@ Freepik: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [Vibe-Workflow](https://github.com/SamurAIGPT/Vibe-Workflow) | Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFauna AI — node-based AI workflow builder for generative image & video pipelines | MIT | ★ 665 |
+| [Vibe-Workflow](https://github.com/SamurAIGPT/Vibe-Workflow) | Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFauna AI — node-based AI workflow builder for generative image & video pipelines | MIT | ★ 664 |
 | [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) | Self-hostable AI image and video generation studio with 600+ models. | MIT | ★ 41k |
 
 ### Grok Bot
@@ -1123,11 +1124,11 @@ Grok Bot: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [open-grok-bot](https://github.com/Anil-matcha/open-grok-bot) | Open-source alternative to Grok bot with a FastAPI API, Next.js UI, governed computer use, Docker/remote runtimes, approvals, connectors, and local-first state. | See repo | ★ 31 |
+| [open-grok-bot](https://github.com/Anil-matcha/open-grok-bot) | Open-source alternative to Grok bot with a FastAPI API, Next.js UI, governed computer use, Docker/remote runtimes, approvals, connectors, and local-first state. | See repo | ★ 32 |
 | [open-dots](https://github.com/Anil-matcha/open-dots) | Open-source, self-hosted AI agent workspace and alternative to OpenAI Dots, Meta Muse, Grok Bot, Instinct, Manus Cue, Claude Cowork, and ChatGPT agent. MIT-lice | Apache-2.0 | ★ 7.4k |
 | [kwant](https://github.com/alexsergivan/kwant) | Self-hosted team of AI bots in one Rust binary. Bots hand work to each other, run routines and ask before risky actions. Uses your own AI accounts. | AGPL-3.0 | ★ 750 |
 | [SwarmHub](https://github.com/conrader/swarmhub) | Native Mac chat app that runs Claude Code, Codex, Gemini CLI and OpenCode as persistent bots on your Mac or SSH server. Imports Grok Bot bots. MIT, $0. | MIT | ★ 6 |
-| [AppuBot](https://github.com/sarthakguptadev/AppuBot) | Open-source team of AI bots, each with its own job, that hand tasks to each other and work in your real apps, on the AI plan you already have. | Apache-2.0 | ★ 203 |
+| [AppuBot](https://github.com/sarthakguptadev/AppuBot) | Open-source team of AI bots, each with its own job, that hand tasks to each other and work in your real apps, on the AI plan you already have. | Apache-2.0 | ★ 206 |
 
 ### ElevenLabs
 
@@ -1211,7 +1212,7 @@ Krea: paid SaaS product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) | Self-hostable AI image and video generation studio with 600+ models. | MIT | ★ 41k |
-| [Vibe-Workflow](https://github.com/SamurAIGPT/Vibe-Workflow) | Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFauna AI — node-based AI workflow builder for generative image & video pipelines | MIT | ★ 665 |
+| [Vibe-Workflow](https://github.com/SamurAIGPT/Vibe-Workflow) | Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFauna AI — node-based AI workflow builder for generative image & video pipelines | MIT | ★ 664 |
 
 ### NotebookLM
 
@@ -1221,7 +1222,7 @@ NotebookLM: paid SaaS product.
 |---|---|---|---|
 | [notebookllama](https://github.com/run-llama/notebookllama) | A fully open-source, LlamaCloud-backed alternative to NotebookLM | MIT | ★ 2.0k |
 | [insights-lm-public](https://github.com/theaiautomators/insights-lm-public) | Open-source, self-hosted alternative to NotebookLM. Chat with your documents, generate audio summaries, and ground AI in your own sources—built with Supabase an | MIT | ★ 663 |
-| [Knovum](https://github.com/madebyzan/knovum) | Open source desktop knowledge base that answers from your own notes, PDFs and recordings, with citations to the page or timestamp behind each answer. | MIT | ★ 244 |
+| [Knovum](https://github.com/madebyzan/knovum) | Open source desktop knowledge base that answers from your own notes, PDFs and recordings, with citations to the page or timestamp behind each answer. | MIT | ★ 245 |
 
 ### Murf AI
 
@@ -1255,7 +1256,7 @@ Weavy: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [Vibe-Workflow](https://github.com/SamurAIGPT/Vibe-Workflow) | Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFauna AI — node-based AI workflow builder for generative image & video pipelines | MIT | ★ 665 |
+| [Vibe-Workflow](https://github.com/SamurAIGPT/Vibe-Workflow) | Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFauna AI — node-based AI workflow builder for generative image & video pipelines | MIT | ★ 664 |
 
 ### Replika
 
@@ -1346,7 +1347,7 @@ FloraFauna AI: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [Vibe-Workflow](https://github.com/SamurAIGPT/Vibe-Workflow) | Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFauna AI — node-based AI workflow builder for generative image & video pipelines | MIT | ★ 665 |
+| [Vibe-Workflow](https://github.com/SamurAIGPT/Vibe-Workflow) | Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFauna AI — node-based AI workflow builder for generative image & video pipelines | MIT | ★ 664 |
 
 ### Lensa AI
 
@@ -1388,7 +1389,7 @@ E2B: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [virtx](https://github.com/brekkylab/virtx) | Disposable Linux microVM sandboxes for AI agents and untrusted code, self-hosted on your machine or server and driven from Python, Node or Rust. | Apache-2.0 | ★ 157 |
+| [virtx](https://github.com/brekkylab/virtx) | Disposable Linux microVM sandboxes for AI agents and untrusted code, self-hosted on your machine or server and driven from Python, Node or Rust. | Apache-2.0 | ★ 158 |
 
 ### LangSmith
 
@@ -1396,7 +1397,7 @@ Platform for debugging, testing, evaluating, and monitoring LLM applications and
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [Agentrail](https://github.com/agentrail-co/agentrail) | Open-source agent-readiness CLI (139 checks), GitHub Action, journey linker, and self-hosted simulation core. | Apache-2.0 | ★ 470 |
+| [Agentrail](https://github.com/agentrail-co/agentrail) | Open-source agent-readiness CLI (139 checks), GitHub Action, journey linker, and self-hosted simulation core. | Apache-2.0 | ★ 494 |
 
 ### Lindy
 
@@ -1582,7 +1583,7 @@ Frontend hosting and deployment platform.
 | [kubero](https://github.com/kubero-dev/kubero) | A free and self-hosted PaaS alternative to Heroku / Netlify / Coolify / Vercel / Dokku / Portainer running on Kubernetes | GPL-3.0 | ★ 4.5k |
 | [temps](https://github.com/gotempsh/temps) | AI-native open-source alternative to Vercel + Sentry + PostHog + Pingdom + Resend + E2B. 440+ CLI operations with drop-in skills for Claude Code, Codex & OpenCo | Apache-2.0 | ★ 1.2k |
 | [Forge](https://github.com/reliant-labs/forge) | Apache-2.0 framework and CLI to deploy static sites and container apps, with built-in telemetry and release health checks. | Apache-2.0 | ★ 13 |
-| [Levelrail](https://github.com/glincker/levelrail) | Self-hosted deploy platform. Deploy from Git, Docker, Compose or static sites, with databases, backups, automatic SSL, preview links, CLI and MCP for AI agents. | Apache-2.0 | ★ 515 |
+| [Levelrail](https://github.com/glincker/levelrail) | Self-hosted deploy platform. Deploy from Git, Docker, Compose or static sites, with databases, backups, automatic SSL, preview links, CLI and MCP for AI agents. | Apache-2.0 | ★ 516 |
 
 ### Auth0
 
@@ -1605,7 +1606,7 @@ API testing and development.
 | [Bruno](https://github.com/usebruno/bruno) | Git-friendly offline API client. | MIT | ★ 49k |
 | [Hoppscotch](https://github.com/hoppscotch/hoppscotch) | Lightweight open source API development ecosystem. | MIT | ★ 81k |
 | [Pororoca](https://github.com/alexandrehtrb/Pororoca) | An API testing tool with support for HTTP/2 and HTTP/3. Alternative to Postman. | NOASSERTION | ★ 670 |
-| [Probe](https://github.com/crizant/probe) | Fast native local-first API client for macOS, Windows and Linux, with a CLI for CI. Collections are plain YAML files you keep in Git. | Apache-2.0 | ★ 81 |
+| [Probe](https://github.com/crizant/probe) | Fast native local-first API client for macOS, Windows and Linux, with a CLI for CI. Collections are plain YAML files you keep in Git. | Apache-2.0 | ★ 82 |
 
 ### LaunchDarkly
 
@@ -1769,7 +1770,7 @@ ShipFast: paid SaaS product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [ai-saas-starter](https://github.com/SamurAIGPT/ai-saas-starter) | Production-ready Next.js AI SaaS boilerplate | See repo | ★ 31 |
-| [a7S Builder](https://github.com/A7s-AI/a7s-builder) | Agent-native Cloudflare Workers SaaS starter with TanStack Start, D1/R2, Stripe/Dodo/Waffo billing, atomic credit ledger, 8 languages, and MCP. | MIT | ★ 909 |
+| [a7S Builder](https://github.com/A7s-AI/a7s-builder) | Agent-native Cloudflare Workers SaaS starter with TanStack Start, D1/R2, Stripe/Dodo/Waffo billing, atomic credit ledger, 8 languages, and MCP. | MIT | ★ 908 |
 
 ### AWS Cognito
 
@@ -1794,7 +1795,7 @@ Iframely: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [embisto](https://github.com/pantafive/embisto) | Self-hosted link previews: give it a URL, get the title, description, sized image, icon and player. Single Go binary or Go library. | MIT | ★ 8 |
+| [embisto](https://github.com/pantafive/embisto) | Self-hosted link previews: give it a URL, get the title, description, sized image, icon and player. Single Go binary or Go library. | MIT | ★ 9 |
 
 ### Ionic Appflow
 
@@ -1893,7 +1894,7 @@ Helpdesk and ticketing.
 |---|---|---|---|
 | [Zammad](https://github.com/zammad/zammad) | Web-based helpdesk and customer support system. | AGPL-3.0 | ★ 6.2k |
 | [chatwoot](https://github.com/chatwoot/chatwoot) | Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬 | NOASSERTION | ★ 42k |
-| [libredesk](https://github.com/abhinavxd/libredesk) | Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. | AGPL-3.0 | ★ 5.8k |
+| [libredesk](https://github.com/abhinavxd/libredesk) | Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. | AGPL-3.0 | ★ 5.9k |
 
 ### Intercom
 
@@ -1904,7 +1905,7 @@ Customer messaging and support.
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | Omnichannel customer support platform. | MIT | ★ 42k |
 | [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by | MIT | ★ 5.9k |
 | [chaskiq](https://github.com/chaskiq/chaskiq) | A full featured Live Chat, Support & Marketing platform, alternative to Intercom, Drift, Crisp. | NOASSERTION | ★ 3.6k |
-| [libredesk](https://github.com/abhinavxd/libredesk) | Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. | AGPL-3.0 | ★ 5.8k |
+| [libredesk](https://github.com/abhinavxd/libredesk) | Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. | AGPL-3.0 | ★ 5.9k |
 | [FeedLog](https://github.com/linkcraftstudio/feedlog) | Open-source AI customer support for SaaS teams, with an AI widget, knowledge base, shared inbox, and customer feedback workflows. | MIT | ★ 223 |
 
 ### Crisp
@@ -2043,7 +2044,7 @@ Lexware Office: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [SoloOffice](https://github.com/TingelTangelBob/SoloOffice) | Self-hosted invoicing for freelancers in Germany, with quotes, XRechnung and ZUGFeRD e-invoices, local receipt OCR and cash-basis reports. German UI, beta. | AGPL-3.0 | ★ 3 |
+| [SoloOffice](https://github.com/TingelTangelBob/SoloOffice) | Self-hosted invoicing for freelancers in Germany, with quotes, XRechnung and ZUGFeRD e-invoices, local receipt OCR and cash-basis reports. German UI, beta. | AGPL-3.0 | ★ 4 |
 
 ### Unit21/Verafin/Oscilar/Actimize/Abrigo
 
@@ -2063,7 +2064,7 @@ Screen recording and sharing.
 |---|---|---|---|
 | [Cap](https://github.com/CapSoftware/Cap) | Open source screen recorder and sharing tool. | AGPL-3.0 | ★ 27k |
 | [better-shot](https://github.com/KartikLabhshetwar/better-shot) | Screenshot, screen recording, and video editor for macOS. Native SwiftUI app with capture deck, 75+ customizable shortcuts, URL scheme automation, and self-host | NOASSERTION | ★ 2.5k |
-| [Vertov](https://github.com/ankurmans/vertov-screen-recorder) | Self-hostable browser screen and camera recorder with transcript editing and share links. | AGPL-3.0 | ★ 588 |
+| [Vertov](https://github.com/ankurmans/vertov-screen-recorder) | Self-hostable browser screen and camera recorder with transcript editing and share links. | AGPL-3.0 | ★ 589 |
 
 ### Opus Clip
 
@@ -2076,7 +2077,7 @@ Opus Clip: paid SaaS product.
 | [Reelsaw](https://github.com/osbytes/reelsaw) | Self-hosted AI clipper: long videos to vertical shorts with face-tracked reframing, verified filler cuts and captions. Runs fully local with Ollama. | AGPL-3.0 | ★ 36 |
 | [hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp) | Turn long videos into branded, captioned vertical shorts. Your agent picks and scores the moments from the transcript; clips render on your own computer. | MIT | ★ 0 |
 | [Clipshaper](https://github.com/hollowbit-dev/clipshaper) | Desktop app that turns long videos into vertical clips with captions, on your own computer. No upload, no watermark. | GPL-3.0 | ★ 4 |
-| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | Free Windows app that turns Twitch, Kick and YouTube VODs into captioned 9:16 clips on your own PC; local AI picks the highlights and tracks the speaker. | Apache-2.0 | ★ 943 |
+| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | Free Windows app that turns Twitch, Kick and YouTube VODs into captioned 9:16 clips on your own PC; local AI picks the highlights and tracks the speaker. | Apache-2.0 | ★ 944 |
 
 ### SubMagic
 
@@ -2124,7 +2125,7 @@ Adobe After Effects: paid Adobe Creative Cloud product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [EffectCraft](https://github.com/storytold/effectcraft) | EffectCraft: An open-source motion graphics and compositing tool written from scratch in Rust | Apache-2.0 | ★ 10k |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | HTML-based motion graphics and video: titles, charts and animations written in HTML, CSS and GSAP, rendered to MP4 by a CLI, by hand or by an AI coding agent. | Apache-2.0 | ★ 115k |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | HTML-based motion graphics and video: titles, charts and animations written in HTML, CSS and GSAP, rendered to MP4 by a CLI, by hand or by an AI coding agent. | Apache-2.0 | ★ 116k |
 
 ### Adobe Premiere Pro
 
@@ -2265,7 +2266,7 @@ Folge: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [StepForge](https://github.com/Twest2/StepForge) | Turn your clicks into step-by-step guides. A free, local-first desktop app for Windows and Linux: record a task, edit the steps, then export to PDF, Word, Power | Apache-2.0 | ★ 34 |
+| [StepForge](https://github.com/Twest2/StepForge) | Turn your clicks into step-by-step guides. A free, local-first desktop app for Windows and Linux: record a task, edit the steps, then export to PDF, Word, Power | Apache-2.0 | ★ 35 |
 
 ### GitBook
 
@@ -2289,7 +2290,7 @@ Scribe: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [StepForge](https://github.com/Twest2/StepForge) | Turn your clicks into step-by-step guides. A free, local-first desktop app for Windows and Linux: record a task, edit the steps, then export to PDF, Word, Power | Apache-2.0 | ★ 34 |
+| [StepForge](https://github.com/Twest2/StepForge) | Turn your clicks into step-by-step guides. A free, local-first desktop app for Windows and Linux: record a task, edit the steps, then export to PDF, Word, Power | Apache-2.0 | ★ 35 |
 | [StepCast](https://github.com/zhanghucheng/stepcast) | Local-first macOS, Windows, and browser SOP & bug repro recorder with 1.85x auto-zoom, on-device PII blur, and offline HTML/Markdown/PDF/GIF export. | MIT | ★ 2 |
 
 ### Tango
@@ -2298,7 +2299,7 @@ Tango: paid SaaS product.
 
 | Alternative | Description | License | Stars |
 |---|---|---|---|
-| [StepForge](https://github.com/Twest2/StepForge) | Turn your clicks into step-by-step guides. A free, local-first desktop app for Windows and Linux: record a task, edit the steps, then export to PDF, Word, Power | Apache-2.0 | ★ 34 |
+| [StepForge](https://github.com/Twest2/StepForge) | Turn your clicks into step-by-step guides. A free, local-first desktop app for Windows and Linux: record a task, edit the steps, then export to PDF, Word, Power | Apache-2.0 | ★ 35 |
 
 ## Health
 

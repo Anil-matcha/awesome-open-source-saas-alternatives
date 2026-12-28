@@ -1427,6 +1427,12 @@
     "repo": "every-app/open-seo",
     "license": "MIT",
     "description": "Open source alternative to Semrush and Ahrefs"
+   },
+   {
+    "name": "Quasarank Lite",
+    "repo": "quasarank/quasarank",
+    "license": "MIT",
+    "description": "Open-source (MIT) local-first SEO CLI with a native MCP server connecting AI coding agents to technical search diagnostics."
    }
   ]
  },
