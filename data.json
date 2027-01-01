@@ -4608,6 +4608,12 @@
     "repo": "aai-labs/agent-barn",
     "license": "Apache-2.0",
     "description": "Open-source (Apache-2.0) control plane for AI agents: chat in Slack or Teams, self-host on your own Kubernetes with Helm, every action logged."
+   },
+   {
+    "name": "aiFetchly",
+    "repo": "robertzengcn/aiFetchly",
+    "license": "Apache-2.0",
+    "description": "Local-first desktop AI agent for business automation with browser automation and scheduled tasks. Apache-2.0; freemium. Submitted by the aiFetchly team."
    }
   ]
  },
