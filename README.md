@@ -1061,7 +1061,7 @@ AI chat assistant.
 | [LibreChat](https://github.com/danny-avila/LibreChat) | Multi-provider ChatGPT-style interface. | MIT | ★ 49k |
 | [jan](https://github.com/janhq/jan) | Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. | NOASSERTION | ★ 47k |
 | [JoeBro](https://github.com/joexk1/JoeBro) | Native macOS AI workspace with a local backend: chat, document editing, memory and MCP tools, using Ollama or any API. | GPL-3.0 | ★ 111 |
-| [Quock](https://github.com/matteocelani/quock) | Open-source iPhone app to chat with Ollama Cloud models, with streaming replies, image and file attachments and web search. | MIT | ★ 20 |
+| [Quock](https://github.com/matteocelani/quock) | Privacy-first, open-source Ollama app for iPhone, iPad and Mac: small models run on the device, offline, no account; Ollama Cloud for bigger ones. | MIT | ★ 20 |
 | [next-vibe](https://github.com/techfreaque/next-vibe) | Self-hostable multi-model AI chat behind unbottled.ai: 100+ models incl. uncensored ones, per-chat filter level, media generation, OpenAI/Anthropic API. | GPL-3.0 | ★ 21 |
 | [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) | Desktop AI assistant for macOS, Windows and Linux that runs models on your computer: chat, image generation, file search and MCP tools. | AGPL-3.0 | ★ 228 |
 

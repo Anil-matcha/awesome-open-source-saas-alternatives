@@ -940,7 +940,7 @@
     "name": "Quock",
     "repo": "matteocelani/quock",
     "license": "MIT",
-    "description": "Open-source iPhone app to chat with Ollama Cloud models, with streaming replies, image and file attachments and web search."
+    "description": "Privacy-first, open-source Ollama app for iPhone, iPad and Mac: small models run on the device, offline, no account; Ollama Cloud for bigger ones."
    },
    {
     "name": "next-vibe",
